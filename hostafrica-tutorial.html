@@ -1,0 +1,1102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Learn how to host a website with HOSTAFRICA. Complete web hosting tutorial for beginners covering domain names, cPanel, DirectAdmin, WordPress, SSL and website uploads.">
+
+<title>How to Host a Website with HOSTAFRICA</title>
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+body {
+    font-family:Arial,sans-serif;
+    background:#f4f6fa;
+    color:#263238;
+    line-height:1.8;
+}
+
+header {
+    background:#102b46;
+    color:white;
+    padding:35px 15px;
+    text-align:center;
+}
+
+header h1 {
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+header p {
+    color:#d5e4f1;
+}
+
+nav {
+    background:#173f63;
+    padding:14px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+nav a {
+    color:white;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:bold;
+}
+
+nav a:hover {
+    color:#ffcc4d;
+}
+
+.container {
+    max-width:1000px;
+    margin:25px auto;
+    padding:15px;
+}
+
+.card {
+    background:white;
+    padding:25px;
+    margin-bottom:22px;
+    border-radius:10px;
+    box-shadow:0 3px 12px rgba(0,0,0,.06);
+}
+
+h2 {
+    color:#123e62;
+    margin-bottom:15px;
+    font-size:23px;
+}
+
+h3 {
+    color:#175c83;
+    margin:18px 0 8px;
+}
+
+p {
+    margin-bottom:12px;
+}
+
+ul,ol {
+    padding-left:25px;
+    margin-bottom:15px;
+}
+
+li {
+    margin-bottom:8px;
+}
+
+a {
+    color:#0877bd;
+}
+
+.cta {
+    background:#fff2d5;
+    border:1px solid #f1c66d;
+    padding:22px;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+.cta h3 {
+    color:#684500;
+    margin-top:0;
+}
+
+.cta a {
+    display:inline-block;
+    background:#e47a12;
+    color:white;
+    padding:12px 20px;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+.note {
+    background:#e8f4ff;
+    border-left:4px solid #1685c5;
+    padding:14px;
+    margin:15px 0;
+}
+
+.warning {
+    background:#fff0ed;
+    border-left:4px solid #e15a46;
+    padding:14px;
+    margin:15px 0;
+}
+
+.step {
+    border-left:4px solid #1685c5;
+    padding:5px 0 5px 18px;
+    margin:20px 0;
+}
+
+pre {
+    background:#17212b;
+    color:#a8e6b2;
+    padding:18px;
+    overflow-x:auto;
+    border-radius:6px;
+    margin:15px 0;
+}
+
+code {
+    background:#17212b;
+    color:#a8e6b2;
+    padding:2px 5px;
+    border-radius:4px;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+    margin:15px 0;
+}
+
+td,th {
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:left;
+}
+
+th {
+    background:#173f63;
+    color:white;
+}
+
+footer {
+    background:#102b46;
+    color:white;
+    text-align:center;
+    padding:35px 15px;
+}
+
+footer h3 {
+    color:white;
+}
+
+footer p {
+    color:#d5e4f1;
+}
+
+footer a {
+    color:#ffcc4d;
+}
+
+.facebook-btn {
+    display:inline-block;
+    background:#1877F2;
+    color:white !important;
+    padding:12px 24px;
+    border-radius:7px;
+    text-decoration:none;
+    font-weight:bold;
+    margin:12px 0;
+}
+
+.facebook-btn:hover {
+    background:#0d5fc4;
+}
+
+.top {
+    position:fixed;
+    right:15px;
+    bottom:15px;
+    background:#12659b;
+    color:white;
+    padding:10px 15px;
+    border-radius:50px;
+    text-decoration:none;
+    z-index:200;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size:23px;
+    }
+
+    .card {
+        padding:18px;
+    }
+
+    nav {
+        gap:10px;
+    }
+
+    nav a {
+        font-size:11px;
+    }
+
+    table {
+        font-size:13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header id="top">
+    <h1>How to Host a Website with HOSTAFRICA</h1>
+    <p>A Complete Step-by-Step Web Hosting Tutorial for Beginners</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="#intro">Introduction</a>
+    <a href="#requirements">Requirements</a>
+    <a href="#purchase">Buy Hosting</a>
+    <a href="#domain">Domain</a>
+    <a href="#upload">Upload Website</a>
+    <a href="#wordpress">WordPress</a>
+    <a href="#security">Security</a>
+    <a href="#faq">FAQ</a>
+</nav>
+
+<main class="container">
+
+<!-- INTRODUCTION -->
+
+<section class="card" id="intro">
+
+<h2>1. Introduction to Website Hosting</h2>
+
+<p>
+Website hosting is a service that allows individuals and
+businesses to make their websites accessible on the internet.
+</p>
+
+<p>
+When you create a website using HTML, CSS, JavaScript,
+PHP or another programming language, your website files
+need to be stored on an internet-connected server.
+</p>
+
+<p>
+A web hosting company provides the server space and
+infrastructure needed to make your website available
+to visitors around the world.
+</p>
+
+<h3>What is HOSTAFRICA?</h3>
+
+<p>
+HOSTAFRICA is a web hosting company that provides
+web hosting, domain registration, WordPress hosting,
+email hosting and other website services.
+</p>
+
+<p>
+In this tutorial, you will learn how to use HOSTAFRICA
+to publish your website on the internet.
+</p>
+
+<div class="cta">
+<h3>Start Hosting Your Website with HOSTAFRICA</h3>
+
+<p>
+Explore available web hosting packages and domain
+registration options.
+</p>
+
+<a href="https://www.hostafrica.ng/hosting/web-hosting/?aff=3440"
+target="_blank" rel="noopener sponsored">
+Get Web Hosting Now
+</a>
+</div>
+
+</section>
+
+<!-- REQUIREMENTS -->
+
+<section class="card" id="requirements">
+
+<h2>2. What You Need Before Hosting a Website</h2>
+
+<p>
+Before purchasing hosting, prepare the following:
+</p>
+
+<ol>
+<li><b>A website:</b> Create one using HTML, CSS, JavaScript, PHP or WordPress.</li>
+<li><b>A domain name:</b> Your website address, such as example.com.ng.</li>
+<li><b>A hosting account:</b> Provides storage and server resources.</li>
+<li><b>Internet connection:</b> Needed to manage your hosting account.</li>
+<li><b>Website files:</b> Prepare your HTML, CSS, JavaScript and images.</li>
+</ol>
+
+<h3>Examples of Website Files</h3>
+
+<pre>
+mywebsite/
+|
+|-- index.html
+|-- about.html
+|-- contact.html
+|
+|-- css/
+|   |-- style.css
+|
+|-- js/
+|   |-- script.js
+|
+|-- images/
+    |-- logo.png
+</pre>
+
+<div class="note">
+<strong>Important:</strong>
+Your homepage should normally be named index.html
+or index.php.
+</div>
+
+</section>
+
+<!-- PURCHASE -->
+
+<section class="card" id="purchase">
+
+<h2>3. How to Purchase Web Hosting from HOSTAFRICA</h2>
+
+<div class="step">
+<h3>Step 1: Visit HOSTAFRICA</h3>
+
+<p>
+Open your browser and visit the HOSTAFRICA Nigeria
+web hosting page.
+</p>
+
+<a href="https://www.hostafrica.ng/hosting/web-hosting/?aff=3440"
+target="_blank" rel="noopener sponsored">
+Visit HOSTAFRICA
+</a>
+</div>
+
+<div class="step">
+<h3>Step 2: Choose a Hosting Package</h3>
+
+<p>
+Explore available hosting packages and compare their features.
+</p>
+
+<ul>
+<li>Storage space.</li>
+<li>Bandwidth and traffic allowance.</li>
+<li>Number of websites allowed.</li>
+<li>Email accounts.</li>
+<li>Database support.</li>
+<li>SSL certificate availability.</li>
+<li>Backup options.</li>
+</ul>
+</div>
+
+<div class="step">
+<h3>Step 3: Select a Hosting Plan</h3>
+
+<p>
+Choose a package that matches your website requirements.
+A small personal website may require fewer resources
+than an online store or news website.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 4: Select Your Domain Name</h3>
+
+<p>
+Choose whether you want to register a new domain,
+transfer an existing domain or use a domain you already own.
+</p>
+
+<p>Examples:</p>
+
+<ul>
+<li>mywebsite.com</li>
+<li>mywebsite.com.ng</li>
+<li>mywebsite.ng</li>
+<li>mywebsite.org</li>
+</ul>
+</div>
+
+<div class="step">
+<h3>Step 5: Create Your Account</h3>
+
+<p>
+Enter your requested account information, contact details
+and billing information.
+</p>
+</div>
+
+<div class="step">
+<h3>Step 6: Complete Payment</h3>
+
+<p>
+Choose an available payment method and complete
+your hosting purchase.
+</p>
+
+<p>
+Check your email for your hosting welcome information.
+</p>
+</div>
+
+<div class="note">
+Hosting prices, promotions and package features can change.
+Always confirm the current details on the official website.
+</div>
+
+</section>
+
+<!-- DOMAIN -->
+
+<section class="card" id="domain">
+
+<h2>4. Understanding Domain Names and DNS</h2>
+
+<p>
+A domain name is the address visitors enter into their
+browsers to access your website.
+</p>
+
+<pre>https://www.example.com</pre>
+
+<h3>What is DNS?</h3>
+
+<p>
+DNS means Domain Name System. It connects a domain name
+to the server where your website is hosted.
+</p>
+
+<h3>How to Connect Your Domain to HOSTAFRICA</h3>
+
+<ol>
+<li>Log in to your HOSTAFRICA client account.</li>
+<li>Locate your domain and hosting management options.</li>
+<li>Find the nameserver or DNS information provided for your hosting service.</li>
+<li>If your domain is registered elsewhere, log in to that registrar.</li>
+<li>Update your nameservers or DNS records according to HOSTAFRICA's instructions.</li>
+<li>Save your changes.</li>
+<li>Allow time for DNS changes to propagate.</li>
+</ol>
+
+<div class="warning">
+Do not copy random nameservers from another website.
+Use the exact nameservers or DNS records assigned
+to your hosting account.
+</div>
+
+<h3>What is DNS Propagation?</h3>
+
+<p>
+DNS propagation is the process through which DNS changes
+become visible across different internet networks.
+It can take some time depending on DNS settings and caching.
+</p>
+
+</section>
+
+<!-- UPLOAD -->
+
+<section class="card" id="upload">
+
+<h2>5. How to Upload Your HTML Website to HOSTAFRICA</h2>
+
+<p>
+If you have already created your website using HTML,
+CSS and JavaScript, you can upload it to your hosting account.
+</p>
+
+<h3>Step 1: Log in to Your Hosting Control Panel</h3>
+
+<p>
+Open your hosting control panel using the login details
+provided in your hosting welcome email or client area.
+</p>
+
+<p>
+Depending on your hosting package, you may use DirectAdmin
+or cPanel.
+</p>
+
+<h3>Step 2: Open File Manager</h3>
+
+<p>
+Find File Manager in your hosting control panel.
+It allows you to upload, create, edit and delete website files.
+</p>
+
+<h3>Step 3: Locate Your Website's Public Folder</h3>
+
+<p>For cPanel, the main website directory is usually:</p>
+
+<pre>public_html/</pre>
+
+<p>For DirectAdmin, it is commonly:</p>
+
+<pre>domains/yourdomain.com/public_html/</pre>
+
+<p>
+Your exact directory can depend on your hosting setup.
+</p>
+
+<h3>Step 4: Upload Your Website Files</h3>
+
+<ol>
+<li>Open the correct public website directory.</li>
+<li>Click Upload.</li>
+<li>Select your website files or a compressed ZIP archive.</li>
+<li>Wait for the upload to finish.</li>
+<li>If you uploaded a ZIP archive, extract it in the correct directory.</li>
+<li>Ensure index.html or index.php is directly inside the website root.</li>
+</ol>
+
+<h3>Step 5: Test Your Website</h3>
+
+<p>Open your domain in a browser:</p>
+
+<pre>https://www.yourdomain.com</pre>
+
+<p>
+If everything is configured correctly, your website
+should display its homepage.
+</p>
+
+<div class="note">
+If your website displays an error page or blank page,
+check your file names, upload directory, permissions
+and website configuration.
+</div>
+
+<h3>Alternative: Upload Using FTP</h3>
+
+<p>
+You can transfer website files using an FTP client
+such as FileZilla.
+</p>
+
+<ol>
+<li>Download and install FileZilla.</li>
+<li>Open FileZilla.</li>
+<li>Enter your hosting server address.</li>
+<li>Enter your FTP username and password.</li>
+<li>Enter the connection port and protocol provided by your host.</li>
+<li>Connect to your hosting account.</li>
+<li>Locate your public website directory.</li>
+<li>Transfer your website files.</li>
+</ol>
+
+<p>
+Use secure FTP settings such as SFTP where supported.
+</p>
+
+<a href="https://filezilla-project.org/"
+target="_blank" rel="noopener">
+Download FileZilla
+</a>
+
+</section>
+
+<!-- WORDPRESS -->
+
+<section class="card" id="wordpress">
+
+<h2>6. How to Install WordPress on HOSTAFRICA</h2>
+
+<p>
+WordPress is a content management system that allows
+you to create websites, blogs, news platforms and
+online stores without manually coding every page.
+</p>
+
+<h3>Step 1: Log in to Your Hosting Control Panel</h3>
+
+<p>
+Access your control panel using your hosting login details.
+</p>
+
+<h3>Step 2: Find the WordPress Installer</h3>
+
+<p>
+If your hosting package provides Softaculous or another
+application installer, open it and select WordPress.
+</p>
+
+<h3>Step 3: Start Installation</h3>
+
+<p>
+Click Install Now if that option is available.
+</p>
+
+<h3>Step 4: Configure WordPress</h3>
+
+<ul>
+<li>Website domain.</li>
+<li>Installation directory.</li>
+<li>Website title.</li>
+<li>Website description.</li>
+<li>Administrator username.</li>
+<li>Strong administrator password.</li>
+<li>Administrator email address.</li>
+</ul>
+
+<h3>Step 5: Complete Installation</h3>
+
+<p>
+Review your settings and click Install.
+Wait for installation to finish.
+</p>
+
+<h3>Step 6: Access Your Dashboard</h3>
+
+<pre>https://yourdomain.com/wp-admin</pre>
+
+<p>
+Enter your administrator login details.
+You can now publish articles, install themes and manage plugins.
+</p>
+
+<div class="note">
+The installer name and available options depend on
+your hosting control panel and package.
+</div>
+
+</section>
+
+<!-- SECURITY -->
+
+<section class="card" id="security">
+
+<h2>7. How to Enable SSL and HTTPS</h2>
+
+<p>
+SSL/TLS helps encrypt information exchanged between
+your website and its visitors.
+</p>
+
+<p>
+A website with HTTPS normally displays a padlock icon
+in supported browsers.
+</p>
+
+<h3>How to Enable SSL</h3>
+
+<ol>
+<li>Log in to your hosting control panel.</li>
+<li>Find the SSL certificate or security section.</li>
+<li>Check whether an SSL certificate is already available.</li>
+<li>Enable or request the certificate using the available options.</li>
+<li>Allow the certificate to be issued and installed.</li>
+<li>Visit your website using HTTPS to test it.</li>
+</ol>
+
+<h3>Force HTTPS</h3>
+
+<p>
+Once SSL is active, you can configure your website
+to redirect visitors from HTTP to HTTPS.
+</p>
+
+<p>For supported Apache servers, an example rule is:</p>
+
+<pre>
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</pre>
+
+<div class="warning">
+Only use this redirect after confirming that SSL works correctly.
+</div>
+
+</section>
+
+<!-- EMAIL -->
+
+<section class="card" id="email">
+
+<h2>8. How to Create a Professional Business Email</h2>
+
+<p>
+A professional email address uses your domain name.
+</p>
+
+<pre>info@yourdomain.com</pre>
+
+<p>
+This looks more professional than using a generic
+email address for your business.
+</p>
+
+<h3>How to Create an Email Account</h3>
+
+<ol>
+<li>Log in to your hosting control panel.</li>
+<li>Find Email Accounts.</li>
+<li>Click Create.</li>
+<li>Select your domain name.</li>
+<li>Enter your preferred email username.</li>
+<li>Create a strong password.</li>
+<li>Complete the setup.</li>
+</ol>
+
+<div class="cta">
+<h3>Get Professional Email Hosting</h3>
+
+<p>
+Create professional email addresses for your business
+using your own domain name.
+</p>
+
+<a href="https://www.hostafrica.ng/email-hosting/?aff=3440"
+target="_blank" rel="noopener sponsored">
+Explore Email Hosting
+</a>
+</div>
+
+</section>
+
+<!-- DATABASE -->
+
+<section class="card" id="database">
+
+<h2>9. How to Create a MySQL Database</h2>
+
+<p>
+A database stores information used by dynamic websites.
+A blog, for example, can use a database to store articles,
+user accounts and comments.
+</p>
+
+<h3>Database Creation Steps</h3>
+
+<ol>
+<li>Log in to your hosting control panel.</li>
+<li>Find MySQL Databases or Database Management.</li>
+<li>Create a new database.</li>
+<li>Create a database user.</li>
+<li>Set a strong database password.</li>
+<li>Assign the user to the database.</li>
+<li>Grant the required privileges.</li>
+<li>Save your database details securely.</li>
+</ol>
+
+<h3>Example PHP Database Connection</h3>
+
+<pre>
+&lt;?php
+
+$host = "localhost";
+$user = "database_user";
+$password = "your_password";
+$database = "database_name";
+
+$conn = new mysqli(
+    $host,
+    $user,
+    $password,
+    $database
+);
+
+if ($conn-&gt;connect_error) {
+    die("Database connection failed");
+}
+
+echo "Database connected successfully";
+
+?&gt;
+</pre>
+
+<p>
+Replace the example credentials with your actual
+database details. Keep real credentials private.
+</p>
+
+</section>
+
+<!-- MANAGEMENT -->
+
+<section class="card" id="management">
+
+<h2>10. How to Manage Your Hosted Website</h2>
+
+<ul>
+<li><b>Update website content:</b> Add new articles and pages.</li>
+<li><b>Backup your files:</b> Keep copies of website files and databases.</li>
+<li><b>Monitor performance:</b> Check loading speed and availability.</li>
+<li><b>Update WordPress:</b> Keep themes and plugins updated.</li>
+<li><b>Protect your website:</b> Use strong passwords.</li>
+<li><b>Check SSL:</b> Ensure your HTTPS certificate remains valid.</li>
+<li><b>Monitor storage:</b> Avoid exceeding your hosting allowance.</li>
+<li><b>Renew services:</b> Watch your domain and hosting renewal dates.</li>
+</ul>
+
+</section>
+
+<!-- ERRORS -->
+
+<section class="card" id="errors">
+
+<h2>11. Common Website Hosting Problems and Solutions</h2>
+
+<h3>Problem 1: Website Not Opening</h3>
+<p>
+Check whether your domain is connected correctly
+and confirm your DNS settings.
+</p>
+
+<h3>Problem 2: 404 Page Not Found</h3>
+<p>
+Check whether the requested file exists in the correct
+directory and whether the URL is correct.
+</p>
+
+<h3>Problem 3: Website Shows a Blank Page</h3>
+<p>
+Check for PHP errors, incorrect file paths and missing
+website files. Review server error logs.
+</p>
+
+<h3>Problem 4: SSL Not Working</h3>
+<p>
+Check that your domain points to the correct server
+and that your certificate is installed.
+</p>
+
+<h3>Problem 5: Database Connection Error</h3>
+<p>
+Check your database name, username, password and permissions.
+</p>
+
+<h3>Problem 6: Website Running Slowly</h3>
+<p>
+Optimize images, reduce unnecessary plugins, enable
+caching where supported and review hosting resources.
+</p>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="card" id="faq">
+
+<h2>12. Frequently Asked Questions</h2>
+
+<h3>1. Can I host an HTML website with HOSTAFRICA?</h3>
+<p>
+Yes. You can upload HTML, CSS, JavaScript and image files
+to the public directory of a compatible web hosting account.
+</p>
+
+<h3>2. Do I need programming knowledge?</h3>
+<p>
+No. You can use WordPress or a website builder without
+writing all your website code yourself.
+</p>
+
+<h3>3. Can I host a PHP website?</h3>
+<p>
+Yes, provided your hosting package supports the PHP
+version and other requirements of your application.
+</p>
+
+<h3>4. Can I host multiple websites?</h3>
+<p>
+This depends on your hosting package and its website limits.
+</p>
+
+<h3>5. Do I need to buy a domain separately?</h3>
+<p>
+Not necessarily. Some hosting packages include a domain offer.
+Check the current package conditions.
+</p>
+
+<h3>6. Can I host a WordPress website?</h3>
+<p>
+Yes. Choose a compatible hosting package and install WordPress.
+</p>
+
+<h3>7. How long does it take to host a website?</h3>
+<p>
+Uploading files can take minutes, but domain registration,
+DNS propagation and SSL setup may take longer.
+</p>
+
+<h3>8. Can I manage my website with my phone?</h3>
+<p>
+Yes. You can access many hosting control panels and
+website management tools through a mobile browser.
+</p>
+
+<h3>9. Does hosting automatically create my website?</h3>
+<p>
+No. Hosting provides the server environment.
+You still need to create your website or install WordPress.
+</p>
+
+</section>
+
+<!-- CHECKLIST -->
+
+<section class="card" id="checklist">
+
+<h2>13. Website Hosting Checklist</h2>
+
+<p>Before announcing your website to the public, confirm:</p>
+
+<ul>
+<li>Domain name is registered.</li>
+<li>Hosting package is active.</li>
+<li>Domain points to the correct hosting account.</li>
+<li>Website files are uploaded correctly.</li>
+<li>Homepage is named correctly.</li>
+<li>Website opens successfully.</li>
+<li>HTTPS is working.</li>
+<li>Website looks good on mobile devices.</li>
+<li>Contact forms and links work.</li>
+<li>Backups and security are configured.</li>
+</ul>
+
+</section>
+
+<!-- FINAL CTA -->
+
+<section class="card">
+
+<h2>14. Start Your Website Today</h2>
+
+<p>
+You have now learned the basic process of hosting a website
+with HOSTAFRICA.
+</p>
+
+<p>
+From registering your domain name to uploading website
+files, installing WordPress and enabling HTTPS, you now
+have a foundation for publishing your website online.
+</p>
+
+<div class="cta">
+<h3>Ready to Put Your Website Online?</h3>
+
+<p>
+Visit HOSTAFRICA and explore its hosting packages.
+Choose the service that meets your website requirements.
+</p>
+
+<a href="https://www.hostafrica.ng/hosting/web-hosting/?aff=3440"
+target="_blank" rel="noopener sponsored">
+Get Started with HOSTAFRICA
+</a>
+</div>
+
+</section>
+
+<!-- RESOURCES -->
+
+<section class="card">
+
+<h2>15. Additional Learning Resources</h2>
+
+<ul>
+<li>
+<a href="https://www.hostafrica.ng/"
+target="_blank" rel="noopener">
+HOSTAFRICA Official Website
+</a>
+</li>
+
+<li>
+<a href="https://help.hostafrica.com/"
+target="_blank" rel="noopener">
+HOSTAFRICA Help Centre
+</a>
+</li>
+
+<li>
+<a href="https://wordpress.org/documentation/"
+target="_blank" rel="noopener">
+WordPress Documentation
+</a>
+</li>
+
+<li>
+<a href="https://filezilla-project.org/"
+target="_blank" rel="noopener">
+FileZilla Official Website
+</a>
+</li>
+</ul>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Learn Website Development</h3>
+
+<p>
+Learn HTML, CSS, JavaScript, PHP, databases and web hosting.
+</p>
+
+<p>
+<a href="index.html">Visit Homepage</a>
+</p>
+
+<div style="margin:25px 0;">
+
+<h3>Follow Us on Facebook</h3>
+
+<p>
+Follow our Facebook page for technology tutorials,
+web development tips and updates.
+</p>
+
+<a class="facebook-btn"
+href="https://www.facebook.com/profile.php?id=100094470710864"
+target="_blank"
+rel="noopener noreferrer">
+
+Follow Us on Facebook
+
+</a>
+
+</div>
+
+<p>
+&copy; 2026 Web Hosting Tutorial. All Rights Reserved.
+</p>
+
+</footer>
+
+<a href="#top" class="top">↑ Top</a>
+<script>(function(s){s.dataset.zone='11560080',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+  <script src="https://5gvci.com/act/files/tag.min.js?z=11559859" data-cfasync="false" async></script>
+</body>
+</body>
+</html>
+    
