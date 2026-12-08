@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="WebBook is an online library where you can discover and read books online.">
+<title>WebBook - Your Online Reading Library</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f7f8fc;color:#202b3c}
+
+header{
+ background:#102b50;color:white;padding:18px 7%;
+ display:flex;justify-content:space-between;align-items:center;
+ flex-wrap:wrap;gap:15px
+}
+.logo{font-size:27px;font-weight:bold}
+.logo span{color:#f5b544}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+
+.hero{
+ background:linear-gradient(120deg,#102b50,#17649a);
+ color:white;padding:75px 7%;text-align:center
+}
+.hero h1{font-size:40px;margin-bottom:15px}
+.hero p{font-size:17px;margin-bottom:28px;color:#e3edf8}
+
+.search{
+ max-width:600px;margin:auto;display:flex;background:white;
+ border-radius:8px;overflow:hidden;padding:5px
+}
+.search input{
+ flex:1;padding:14px;border:0;outline:none;
+ font-size:15px;min-width:0
+}
+.search button{
+ background:#f5b544;border:0;padding:0 22px;
+ font-weight:bold;cursor:pointer;border-radius:5px
+}
+
+.container{padding:40px 7%;max-width:1450px;margin:auto}
+.section-title{font-size:25px;margin-bottom:22px}
+
+.categories{
+ display:flex;gap:12px;flex-wrap:wrap;margin-bottom:35px
+}
+.categories button{
+ padding:10px 19px;border:1px solid #dce2ec;
+ border-radius:25px;background:white;cursor:pointer
+}
+.categories button.active,.categories button:hover{
+ background:#102b50;color:white
+}
+
+.books{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+ gap:23px
+}
+.book{
+ background:white;border-radius:10px;overflow:hidden;
+ box-shadow:0 3px 14px #0000000c;transition:.2s
+}
+.book:hover{transform:translateY(-5px)}
+
+.cover{
+ height:220px;display:flex;align-items:center;
+ justify-content:center;text-align:center;padding:20px;
+ color:white;font-size:21px;font-weight:bold;
+ background:linear-gradient(140deg,#183c65,#3576a4)
+}
+.book:nth-child(3n+2) .cover{
+ background:linear-gradient(140deg,#743c58,#c77b8c)
+}
+.book:nth-child(3n) .cover{
+ background:linear-gradient(140deg,#426044,#91a66c)
+}
+
+.book-info{padding:15px}
+.book-info h3{font-size:16px;margin-bottom:8px}
+.book-info p{font-size:13px;color:#77808e;margin-bottom:12px}
+
+.read-btn{
+ display:block;width:100%;padding:11px;
+ background:#102b50;color:white;border:0;
+ border-radius:5px;cursor:pointer;text-align:center;
+ text-decoration:none;font-size:14px
+}
+.read-btn:hover{background:#17649a}
+
+.empty{
+ padding:30px;text-align:center;
+ grid-column:1/-1;color:#777
+}
+
+.about{
+ background:white;padding:35px;border-radius:10px;
+ line-height:1.8;margin-top:45px
+}
+.about h2{margin-bottom:15px}
+
+footer{
+ background:#102b50;color:white;text-align:center;
+ padding:35px 15px;margin-top:45px;line-height:2
+}
+footer a{color:#f5b544;text-decoration:none}
+
+@media(max-width:600px){
+ header{justify-content:center;text-align:center}
+ nav{justify-content:center}
+ .hero{padding:55px 5%}
+ .hero h1{font-size:30px}
+ .container{padding:30px 5%}
+ .books{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .cover{height:170px;font-size:17px}
+ .book-info{padding:10px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">Web<span>Book</span></div>
+ <nav>
+  <a href="#">Home</a>
+  <a href="#books">Books</a>
+  <a href="#categories">Categories</a>
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section class="hero">
+ <h1>Discover a World of Books</h1>
+ <p>Read, learn and explore books from anywhere.</p>
+
+ <div class="search">
+  <input id="searchInput" type="search"
+   placeholder="Search for a book or author...">
+  <button onclick="searchBooks()">Search</button>
+ </div>
+</section>
+
+<main class="container">
+
+<section id="categories">
+ <h2 class="section-title">Explore Categories</h2>
+
+ <div class="categories">
+  <button class="active" onclick="filterBooks('All',this)">All Books</button>
+  <button onclick="filterBooks('Education',this)">Education</button>
+  <button onclick="filterBooks('Technology',this)">Technology</button>
+  <button onclick="filterBooks('Fiction',this)">Fiction</button>
+  <button onclick="filterBooks('History',this)">History</button>
+  <button onclick="filterBooks('Religion',this)">Religion</button>
+  <button onclick="filterBooks('Business',this)">Business</button>
+ </div>
+</section>
+
+<section id="books">
+ <h2 class="section-title">Popular Books</h2>
+ <div class="books" id="bookList"></div>
+</section>
+
+<section class="about" id="about">
+ <h2>About WebBook</h2>
+ <p>
+ Welcome to WebBook, your online reading library. Our mission is
+ to make reading and learning accessible to everyone.
+ Whether you are a student, teacher, professional or book lover,
+ WebBook provides a place to discover books and enjoy reading.
+ </p>
+ <p>
+ Explore different subjects, discover new ideas and develop
+ your knowledge through reading.
+ </p>
+</section>
+
+</main>
+
+<footer id="contact">
+ <h2>WebBook</h2>
+ <p>Your Online Reading Library</p>
+ <p>Discover. Read. Learn.</p>
+ <p><a href="https://www.facebook.com/profile.php?id=100094470710864">Follow Us On Facebook</a> </p>
+ <p>&copy; <span id="year"></span> WebBook. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+const books = [
+ {
+  title:"How to Host a Website with HOSTAFRICA",
+  author:"WebBook Editorial",
+  category:"Technology",
+  link:"hostafrica-tutorial.html"
+ },
+ {
+  title:"How To Monetize Your website With Monetag",
+  author:"WebBook Editorial",
+  category:"Technology",
+  link:"Monetag-monetization.html"
+ },
+ {
+  title:"The Art of Reading",
+  author:"WebBook Editorial",
+  category:"Fiction",
+  link:"books/the-art-of-reading.html"
+ },
+ {
+  title:"World History",
+  author:"WebBook Editorial",
+  category:"History",
+  link:"books/world-history.html"
+ },
+ {
+  title:"The Power of Faith",
+  author:"WebBook Editorial",
+  category:"Religion",
+  link:"books/the-power-of-faith.html"
+ },
+ {
+  title:"Learn How to Use Cleva to Receive Foreign Currency",
+  author:"WebBook Editorial",
+  category:"Business",
+  link:"cleva-tutorial.html"
+ },
+ {
+  title:"Introduction to JavaScript",
+  author:"WebBook Editorial",
+  category:"Technology",
+  link:"books/introduction-to-javascript.html"
+ },
+ {
+  title:"Study Skills",
+  author:"WebBook Editorial",
+  category:"Education",
+  link:"books/study-skills.html"
+ }
+];
+
+let currentCategory = "All";
+
+function displayBooks(data){
+
+ const list = document.getElementById("bookList");
+ list.innerHTML = "";
+
+ if(data.length === 0){
+  list.innerHTML =
+   '<div class="empty">No books found. Try another search.</div>';
+  return;
+ }
+
+ data.forEach(book => {
+
+  const card = document.createElement("article");
+  card.className = "book";
+
+  const cover = document.createElement("div");
+  cover.className = "cover";
+  cover.textContent = book.title;
+
+  const info = document.createElement("div");
+  info.className = "book-info";
+
+  const title = document.createElement("h3");
+  title.textContent = book.title;
+
+  const author = document.createElement("p");
+  author.textContent = book.author;
+
+  const category = document.createElement("p");
+  category.textContent = book.category;
+
+  const button = document.createElement("a");
+  button.className = "read-btn";
+  button.href = book.link;
+  button.textContent = "Read Online";
+
+  info.append(title, author, category, button);
+  card.append(cover, info);
+  list.appendChild(card);
+
+ });
+}
+
+function filterBooks(category,button){
+
+ currentCategory = category;
+
+ document.querySelectorAll(".categories button")
+ .forEach(b => b.classList.remove("active"));
+
+ button.classList.add("active");
+
+ searchBooks();
+}
+
+function searchBooks(){
+
+ const query = document.getElementById("searchInput")
+ .value.toLowerCase();
+
+ const results = books.filter(book => {
+
+  const matchesCategory =
+   currentCategory === "All" ||
+   book.category === currentCategory;
+
+  const matchesSearch =
+   book.title.toLowerCase().includes(query) ||
+   book.author.toLowerCase().includes(query) ||
+   book.category.toLowerCase().includes(query);
+
+  return matchesCategory && matchesSearch;
+
+ });
+
+ displayBooks(results);
+}
+
+document.getElementById("searchInput")
+.addEventListener("input",searchBooks);
+
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+displayBooks(books);
+
+</script>
+
+</body>
+</html>
