@@ -1,0 +1,1075 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#142d4e">
+
+<title>World History - WebBook</title>
+
+<meta name="description" content="Explore the history of the world, from ancient civilizations to the modern age.">
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f3f5f8;
+    color:#252d38;
+    line-height:1.8;
+}
+
+header{
+    background:#142d4e;
+    color:white;
+    padding:20px 15px;
+    text-align:center;
+}
+
+header h1{
+    font-size:27px;
+}
+
+header p{
+    color:#d5deeb;
+    font-size:14px;
+}
+
+nav{
+    background:#203e65;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:5px 10px;
+    display:inline-block;
+    font-size:14px;
+}
+
+.container{
+    max-width:900px;
+    margin:20px auto;
+    padding:15px;
+}
+
+.hero{
+    background:#142d4e;
+    color:white;
+    padding:35px 20px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:28px;
+    margin-bottom:12px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    background:#e6a23c;
+    color:#172b43;
+    padding:11px 18px;
+    border-radius:6px;
+    text-decoration:none;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    margin:5px;
+}
+
+.btn:hover{
+    opacity:.85;
+}
+
+.secondary{
+    background:#203e65;
+    color:white;
+}
+
+.card{
+    background:white;
+    padding:22px;
+    margin-top:20px;
+    border-radius:10px;
+    box-shadow:0 2px 9px rgba(0,0,0,.06);
+}
+
+.card h2{
+    color:#142d4e;
+    margin-bottom:12px;
+}
+
+input{
+    width:100%;
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    margin:12px 0;
+    font-size:16px;
+}
+
+.chapter-list{
+    list-style:none;
+}
+
+.chapter-list li{
+    border-bottom:1px solid #eee;
+}
+
+.chapter-list button{
+    display:block;
+    width:100%;
+    padding:13px 8px;
+    text-align:left;
+    border:none;
+    background:white;
+    color:#203e65;
+    font-size:15px;
+    cursor:pointer;
+}
+
+.chapter-list button:hover{
+    background:#edf3fa;
+}
+
+.chapter{
+    display:none;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+.chapter.active{
+    display:block;
+}
+
+.chapter h2{
+    color:#142d4e;
+    margin-bottom:15px;
+    line-height:1.4;
+}
+
+.chapter h3{
+    color:#244d79;
+    margin-top:22px;
+    margin-bottom:8px;
+}
+
+.chapter p{
+    margin-bottom:14px;
+    text-align:justify;
+}
+
+.chapter ul{
+    padding-left:25px;
+    margin-bottom:15px;
+}
+
+.chapter-navigation{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:8px;
+    margin-top:25px;
+    border-top:1px solid #eee;
+    padding-top:15px;
+}
+
+.progress-container{
+    background:#ddd;
+    height:7px;
+    margin-top:10px;
+    border-radius:10px;
+}
+
+.progress-bar{
+    background:#e6a23c;
+    height:7px;
+    width:0%;
+    border-radius:10px;
+}
+
+footer{
+    background:#142d4e;
+    color:white;
+    padding:25px 15px;
+    text-align:center;
+    margin-top:35px;
+}
+
+footer a{
+    color:#f2c16b;
+    text-decoration:none;
+}
+
+.hidden{
+    display:none;
+}
+
+@media(max-width:600px){
+    .hero h2{
+        font-size:23px;
+    }
+    .chapter{
+        padding:18px;
+    }
+    .chapter-navigation{
+        justify-content:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>WEBBOOK</h1>
+    <p>Your Online Reading Library</p>
+</header>
+
+<nav>
+    <a href="index.html">Homepage</a>
+    <a href="#" onclick="showHome()">Book Curriculum</a>
+    <a href="https://www.facebook.com/profile.php?id=100094470710864" target="_blank">Follow Us</a>
+</nav>
+
+<div class="container">
+
+<!-- HOMEPAGE -->
+
+<div id="home">
+
+<div class="hero">
+    <h2>WORLD HISTORY</h2>
+    <p>A Journey Through Human Civilization, Ancient Empires, Wars, Discoveries and the Modern World.</p>
+    <button class="btn" onclick="openChapter(0)">Start Reading</button>
+    <button class="btn secondary" onclick="document.getElementById('curriculum').scrollIntoView()">View Chapters</button>
+</div>
+
+<div class="card">
+    <h2>About This Book</h2>
+    <p>
+    World History tells the story of humanity from the earliest human societies to the modern world. It explores the development of civilizations, kingdoms, empires, religions, political systems, inventions and international relationships.
+    </p>
+    <p>
+    This book takes readers through important historical periods and explains how the events of the past shaped the world we live in today.
+    </p>
+</div>
+
+<div class="card" id="curriculum">
+    <h2>Table of Contents</h2>
+    <p>Select any chapter below to begin reading.</p>
+    <input type="search" id="searchChapter" placeholder="Search for a chapter..." oninput="filterChapters()">
+    <ul class="chapter-list" id="chapterList"></ul>
+</div>
+
+</div>
+
+<!-- READING AREA -->
+
+<div id="reading" class="hidden">
+
+<div class="card">
+    <button class="btn secondary" onclick="showHome()">← Back to Curriculum</button>
+    <p id="readingCount">Chapter 1 of 31</p>
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+</div>
+
+<div id="chapterContent" class="chapter active"></div>
+
+<div class="chapter-navigation">
+    <button class="btn secondary" onclick="previousChapter()">← Previous</button>
+    <button class="btn" onclick="showHome()">Curriculum</button>
+    <button class="btn" onclick="nextChapter()">Next →</button>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+    <h3>WEBBOOK</h3>
+    <p>Discover Knowledge Through Reading</p>
+    <p><a href="index.html">Visit Homepage</a></p>
+    <p>
+    <a href="https://www.facebook.com/profile.php?id=100094470710864" target="_blank">Follow Us on Facebook</a>
+    </p>
+    <p>© 2026 WebBook. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+const chapters = [
+
+{
+title:"Introduction to World History",
+content:`
+<p>World history is the study of human societies, cultures, civilizations and important events from the earliest periods of human existence to the present day.</p>
+
+<p>It examines how different communities developed and interacted with one another. It also explains how political systems, economic activities, religions, science and technology changed over time.</p>
+
+<h3>Why Is World History Important?</h3>
+
+<p><b>Understanding Civilization:</b> History helps us understand how human beings developed agriculture, cities, governments, education and technology.</p>
+
+<p><b>Learning from the Past:</b> Historical events teach lessons about leadership, conflict, cooperation and human progress.</p>
+
+<p><b>Understanding Different Cultures:</b> History introduces us to the traditions, religions, languages and achievements of different societies.</p>
+
+<h3>Major Historical Periods</h3>
+<ul>
+<li>Prehistory</li>
+<li>Ancient History</li>
+<li>Medieval History</li>
+<li>Early Modern History</li>
+<li>Modern History</li>
+<li>Contemporary History</li>
+</ul>
+`
+},
+
+{
+title:"The Origin of Humanity",
+content:`
+<p>The story of humanity begins millions of years ago in Africa. Scientific evidence indicates that modern humans, known as Homo sapiens, evolved in Africa approximately 300,000 years ago.</p>
+
+<p>Early human ancestors developed physical and intellectual abilities that helped them survive changing environments.</p>
+
+<h3>Early Human Development</h3>
+<p>Important groups studied in human evolution include Australopithecus, Homo habilis, Homo erectus and Homo sapiens.</p>
+
+<h3>Human Migration</h3>
+<p>Modern humans gradually migrated from Africa into other parts of the world, including Asia, Europe, Australia and eventually the Americas.</p>
+
+<p>Migration was influenced by climate, food availability and the search for suitable living conditions.</p>
+`
+},
+
+{
+title:"The Stone Age and Early Human Societies",
+content:`
+<p>The Stone Age was a prehistoric period during which humans used stone as an important material for making tools.</p>
+
+<h3>The Paleolithic Age</h3>
+<p>The Paleolithic, or Old Stone Age, was characterized by hunting, gathering and the use of relatively simple stone tools.</p>
+
+<h3>The Mesolithic Age</h3>
+<p>The Mesolithic, or Middle Stone Age, was a transitional period in many regions. People developed improved tools and adapted to environmental changes.</p>
+
+<h3>The Neolithic Age</h3>
+<p>The Neolithic, or New Stone Age, witnessed the development of agriculture and animal domestication.</p>
+
+<p>Permanent settlements developed as communities became increasingly dependent on farming.</p>
+`
+},
+
+{
+title:"The Development of Agriculture and Civilization",
+content:`
+<p>Agriculture transformed human society. Before farming, many communities depended on hunting, fishing and gathering wild plants.</p>
+
+<p>As people learned to cultivate crops and domesticate animals, they developed more reliable food supplies.</p>
+
+<h3>The Birth of Settlements</h3>
+<p>Agriculture encouraged people to establish permanent villages near rivers and fertile lands.</p>
+
+<h3>The Emergence of Government</h3>
+<p>Larger settlements required systems of organization. People developed leadership structures, laws, religious institutions and systems for distributing resources.</p>
+
+<p>These developments created the foundations of civilization.</p>
+`
+},
+
+{
+title:"Ancient Mesopotamia",
+content:`
+<p>Mesopotamia was one of the earliest centers of urban civilization. It developed mainly between the Tigris and Euphrates rivers in present-day Iraq and surrounding regions.</p>
+
+<h3>The Sumerians</h3>
+<p>The Sumerians established important cities such as Uruk, Ur and Eridu. They developed an early writing system known as cuneiform.</p>
+
+<h3>The Akkadian Empire</h3>
+<p>Sargon of Akkad established one of the earliest known territorial empires around the twenty-fourth century BCE.</p>
+
+<h3>The Babylonian Empire</h3>
+<p>Babylon became an important political and cultural center. King Hammurabi is remembered for his famous collection of laws.</p>
+
+<h3>Achievements</h3>
+<ul>
+<li>Writing systems</li>
+<li>Mathematics and astronomy</li>
+<li>Urban government</li>
+<li>Irrigation agriculture</li>
+<li>Legal traditions</li>
+</ul>
+`
+},
+
+{
+title:"Ancient Egypt",
+content:`
+<p>Ancient Egypt developed along the Nile River in northeastern Africa. The river supported agriculture and helped the civilization flourish for thousands of years.</p>
+
+<h3>The Pharaohs</h3>
+<p>Egypt was governed by rulers known as pharaohs. Famous rulers included Khufu, Hatshepsut, Akhenaten, Tutankhamun, Ramesses II and Cleopatra VII.</p>
+
+<h3>The Pyramids</h3>
+<p>The pyramids were monumental structures built mainly as royal tombs. The Great Pyramid of Giza was constructed during the reign of Pharaoh Khufu.</p>
+
+<h3>Egyptian Writing</h3>
+<p>Ancient Egyptians developed hieroglyphic writing, using symbols to communicate words and ideas.</p>
+
+<h3>Achievements</h3>
+<p>Egypt made important contributions to architecture, mathematics, medicine, agriculture, astronomy and art.</p>
+`
+},
+
+{
+title:"Ancient African Civilizations",
+content:`
+<p>Africa has a long history of powerful kingdoms, empires, trade networks and intellectual achievements.</p>
+
+<h3>The Kingdom of Kush</h3>
+<p>Kush developed south of ancient Egypt in present-day Sudan. It became known for its political power, ironworking and trade.</p>
+
+<h3>The Kingdom of Aksum</h3>
+<p>Aksum developed in present-day Ethiopia and Eritrea. It became an important trading power and adopted Christianity during the fourth century CE.</p>
+
+<h3>The Ghana Empire</h3>
+<p>The Ghana Empire became wealthy through the gold and salt trade in West Africa.</p>
+
+<h3>The Mali Empire</h3>
+<p>The Mali Empire became famous under rulers such as Mansa Musa. Timbuktu developed into an important center of trade and Islamic scholarship.</p>
+
+<h3>The Songhai Empire</h3>
+<p>The Songhai Empire became one of the most influential West African empires during the fifteenth and sixteenth centuries.</p>
+`
+},
+
+{
+title:"Ancient India and China",
+content:`
+<h3>The Indus Valley Civilization</h3>
+<p>The Indus Valley Civilization developed in parts of present-day Pakistan and northwestern India. Its important cities included Harappa and Mohenjo-daro.</p>
+
+<h3>Ancient India</h3>
+<p>India witnessed the development of major philosophical and religious traditions, including Hinduism, Buddhism and Jainism.</p>
+
+<p>The Maurya Empire became one of the largest ancient Indian empires. Emperor Ashoka promoted Buddhism and issued inscriptions encouraging moral conduct.</p>
+
+<h3>Ancient China</h3>
+<p>China developed one of the world's oldest continuous cultural traditions. Important dynasties included Shang, Zhou, Qin and Han.</p>
+
+<h3>Chinese Inventions</h3>
+<p>China contributed paper, printing, the compass and gunpowder to world history.</p>
+`
+},
+
+{
+title:"Ancient Greece",
+content:`
+<p>Ancient Greece played an important role in philosophy, political thought, mathematics, literature and science.</p>
+
+<h3>Athens</h3>
+<p>Athens became famous for developing an early form of democracy.</p>
+
+<h3>Sparta</h3>
+<p>Sparta was a military-oriented city-state that emphasized discipline and military training.</p>
+
+<h3>Greek Philosophers</h3>
+<p>Socrates, Plato and Aristotle were among the most influential philosophers of ancient Greece.</p>
+
+<h3>Alexander the Great</h3>
+<p>Alexander of Macedon established a vast empire through military campaigns, spreading Greek culture across parts of Asia and northeastern Africa.</p>
+`
+},
+
+{
+title:"The Roman Empire",
+content:`
+<p>Rome began as a settlement in central Italy and gradually became one of the most powerful states in ancient history.</p>
+
+<h3>The Roman Republic</h3>
+<p>The Roman Republic developed a political system involving elected officials, assemblies and the Senate.</p>
+
+<h3>Julius Caesar</h3>
+<p>Julius Caesar became a powerful military and political leader whose rise contributed to the end of the Roman Republic.</p>
+
+<h3>Augustus</h3>
+<p>Augustus became the first Roman emperor in 27 BCE.</p>
+
+<h3>Roman Achievements</h3>
+<ul>
+<li>Roads and bridges</li>
+<li>Aqueducts</li>
+<li>Roman law</li>
+<li>Architecture</li>
+<li>Military organization</li>
+</ul>
+
+<p>The Western Roman Empire collapsed in 476 CE, while the Eastern Roman Empire survived until 1453.</p>
+`
+},
+
+{
+title:"The Rise and Spread of Christianity",
+content:`
+<p>Christianity emerged in the first century CE in the Roman province of Judea. It developed from the teachings and ministry of Jesus of Nazareth.</p>
+
+<p>Early Christians spread their beliefs throughout the Roman world and beyond.</p>
+
+<h3>Constantine</h3>
+<p>Roman Emperor Constantine supported Christianity. The Edict of Milan in 313 CE established religious toleration for Christians within the Roman Empire.</p>
+
+<h3>Christianity's Influence</h3>
+<p>Christianity influenced education, art, philosophy, politics and culture across Europe, Africa and other parts of the world.</p>
+`
+},
+
+{
+title:"The Rise and Spread of Islam",
+content:`
+<p>Islam emerged in the Arabian Peninsula during the seventh century CE. Its central religious figure is Prophet Muhammad.</p>
+
+<p>The Quran is the holy book of Islam.</p>
+
+<h3>The Early Caliphates</h3>
+<ul>
+<li>Rashidun Caliphate</li>
+<li>Umayyad Caliphate</li>
+<li>Abbasid Caliphate</li>
+</ul>
+
+<p>Baghdad became a major center of scholarship, medicine, mathematics and philosophy during the Abbasid period.</p>
+
+<p>Islam spread throughout North Africa, West Africa, Central Asia and parts of Europe and South Asia.</p>
+`
+},
+
+{
+title:"Medieval Europe",
+content:`
+<p>Medieval Europe broadly refers to the period between the fifth and fifteenth centuries.</p>
+
+<h3>Feudalism</h3>
+<p>Feudalism was an important political and social arrangement in parts of medieval Europe, involving kings, nobles, knights and peasants.</p>
+
+<h3>The Catholic Church</h3>
+<p>The Church exercised considerable religious and political influence and helped preserve knowledge through monasteries.</p>
+
+<h3>The Crusades</h3>
+<p>The Crusades were religiously motivated military campaigns involving Christian and Muslim powers, particularly in the eastern Mediterranean.</p>
+
+<h3>The Black Death</h3>
+<p>The Black Death was a devastating plague pandemic that reached Europe in the fourteenth century and transformed its economy and society.</p>
+`
+},
+
+{
+title:"African Kingdoms and Empires",
+content:`
+<p>African societies continued to establish influential kingdoms and empires during the medieval and early modern periods.</p>
+
+<h3>The Benin Kingdom</h3>
+<p>The Kingdom of Benin in present-day Nigeria became famous for its political organization and sophisticated bronze and brass artworks.</p>
+
+<h3>The Oyo Empire</h3>
+<p>The Oyo Empire became a major Yoruba political power in West Africa.</p>
+
+<h3>The Kingdom of Kongo</h3>
+<p>The Kingdom of Kongo developed in Central Africa and established diplomatic relationships with Portugal.</p>
+
+<h3>Great Zimbabwe</h3>
+<p>Great Zimbabwe was an important commercial and political center known for impressive stone architecture.</p>
+
+<h3>The Asante Empire</h3>
+<p>The Asante Empire developed in present-day Ghana and became a major political and commercial power.</p>
+`
+},
+
+{
+title:"The Mongol Empire",
+content:`
+<p>The Mongol Empire emerged in the early thirteenth century under Genghis Khan.</p>
+
+<p>Originally a collection of nomadic communities in Central Asia, the Mongols united and developed a powerful military and political organization.</p>
+
+<p>The empire expanded across large areas of Asia and Europe and became the largest contiguous land empire in history.</p>
+
+<h3>Historical Impact</h3>
+<p>Mongol expansion transformed Eurasian politics and encouraged commercial and cultural exchanges along trade routes such as the Silk Road. However, its conquests also caused widespread destruction and suffering.</p>
+`
+},
+
+{
+title:"The Renaissance and Reformation",
+content:`
+<h3>The Renaissance</h3>
+<p>The Renaissance was a period of cultural and intellectual transformation that began in Italian cities during the late medieval period.</p>
+
+<p>It encouraged renewed interest in ancient Greek and Roman literature, philosophy, art and science.</p>
+
+<h3>Important Figures</h3>
+<ul>
+<li>Leonardo da Vinci</li>
+<li>Michelangelo</li>
+<li>Raphael</li>
+<li>Nicolaus Copernicus</li>
+<li>Galileo Galilei</li>
+</ul>
+
+<h3>The Protestant Reformation</h3>
+<p>The Protestant Reformation began in the sixteenth century. Martin Luther challenged certain practices of the Catholic Church in 1517, contributing to the emergence of Protestant churches.</p>
+`
+},
+
+{
+title:"The Age of Exploration",
+content:`
+<p>The Age of Exploration refers to the period when European maritime powers expanded overseas voyages, particularly from the fifteenth century onward.</p>
+
+<h3>Important Explorers</h3>
+<ul>
+<li>Christopher Columbus</li>
+<li>Vasco da Gama</li>
+<li>Ferdinand Magellan</li>
+<li>Bartolomeu Dias</li>
+</ul>
+
+<p>European voyages expanded international trade and contact between continents.</p>
+
+<p>These developments also contributed to conquest, colonialism, the forced displacement of Indigenous populations and the transatlantic slave trade.</p>
+`
+},
+
+{
+title:"The Transatlantic Slave Trade",
+content:`
+<p>The transatlantic slave trade was one of the most tragic events in world history.</p>
+
+<p>Between the sixteenth and nineteenth centuries, millions of Africans were forcibly transported across the Atlantic Ocean to work under slavery, particularly in the Americas.</p>
+
+<h3>Effects on Africa</h3>
+<p>The trade contributed to population loss, warfare, political instability and economic disruption in many African societies.</p>
+
+<h3>Effects on the Americas</h3>
+<p>Enslaved Africans were forced to work on plantations and in mines. Their cultures, music, languages and agricultural knowledge profoundly influenced American societies.</p>
+
+<h3>Abolition</h3>
+<p>Anti-slavery movements contributed to the abolition of the trade and slavery in different countries during the eighteenth and nineteenth centuries.</p>
+`
+},
+
+{
+title:"Colonialism and Imperialism",
+content:`
+<p>Colonialism involved the political and economic domination of one territory by another power.</p>
+
+<p>European colonial expansion intensified during the nineteenth century.</p>
+
+<h3>The Scramble for Africa</h3>
+<p>European powers competed to control African territories during the late nineteenth century.</p>
+
+<p>The Berlin Conference of 1884–1885 established rules among European powers for territorial claims in Africa, without meaningful African participation.</p>
+
+<h3>Effects of Colonialism</h3>
+<ul>
+<li>Loss of political independence</li>
+<li>Exploitation of natural resources</li>
+<li>Introduction of colonial administration</li>
+<li>Expansion of certain transport networks</li>
+<li>Changes to traditional institutions</li>
+<li>Growth of resistance movements</li>
+</ul>
+`
+},
+
+{
+title:"The Industrial Revolution",
+content:`
+<p>The Industrial Revolution began in Britain during the eighteenth century and gradually spread to other parts of the world.</p>
+
+<p>It transformed production from predominantly manual activities toward machine-based manufacturing.</p>
+
+<h3>Important Inventions</h3>
+<ul>
+<li>Improved steam engines</li>
+<li>Mechanized textile machinery</li>
+<li>Railways</li>
+<li>Steamships</li>
+<li>Industrial iron production</li>
+</ul>
+
+<h3>Social Changes</h3>
+<p>Factories became important centers of employment. Cities expanded as people moved from rural communities in search of work.</p>
+
+<p>Industrialization transformed the global economy and contributed to modern capitalism.</p>
+`
+},
+
+{
+title:"The American Revolution",
+content:`
+<p>The American Revolution was the movement through which thirteen British colonies in North America gained independence.</p>
+
+<h3>Causes</h3>
+<p>Disputes over taxation, political representation and colonial rights contributed to the revolution.</p>
+
+<h3>Declaration of Independence</h3>
+<p>On July 4, 1776, the colonies adopted the Declaration of Independence.</p>
+
+<p>The Revolutionary War ended in 1783 when Britain recognized American independence through the Treaty of Paris.</p>
+
+<p>The United States developed a constitutional political system that influenced later democratic movements.</p>
+`
+},
+
+{
+title:"The French Revolution",
+content:`
+<p>The French Revolution began in 1789 and was influenced by economic difficulties, social inequality and political conflict.</p>
+
+<h3>Important Events</h3>
+<ul>
+<li>The Storming of the Bastille</li>
+<li>The Declaration of the Rights of Man and of the Citizen</li>
+<li>The abolition of feudal privileges</li>
+<li>The execution of King Louis XVI</li>
+<li>The Reign of Terror</li>
+</ul>
+
+<p>Napoleon Bonaparte later rose to power and became emperor of France.</p>
+
+<p>The revolution influenced political movements throughout Europe and the wider world.</p>
+`
+},
+
+{
+title:"The First World War",
+content:`
+<p>The First World War lasted from 1914 to 1918 and involved major powers in Europe and their allies across the world.</p>
+
+<h3>Causes</h3>
+<ul>
+<li>Militarism</li>
+<li>Alliances</li>
+<li>Imperial competition</li>
+<li>Nationalism</li>
+<li>Political tensions</li>
+</ul>
+
+<p>The assassination of Archduke Franz Ferdinand of Austria-Hungary in Sarajevo in June 1914 triggered the immediate crisis that led to war.</p>
+
+<h3>Consequences</h3>
+<p>The war caused enormous suffering and transformed international politics. Several empires collapsed, and the Treaty of Versailles was signed in 1919.</p>
+`
+},
+
+{
+title:"The Russian Revolution",
+content:`
+<p>The Russian Revolution of 1917 transformed Russia's political system.</p>
+
+<p>Before the revolution, Russia was ruled by Tsar Nicholas II.</p>
+
+<h3>The February Revolution</h3>
+<p>Protests and political unrest led to the abdication of Nicholas II in 1917.</p>
+
+<h3>The October Revolution</h3>
+<p>The Bolsheviks, led by Vladimir Lenin, seized power later in 1917.</p>
+
+<p>In 1922, the Union of Soviet Socialist Republics was established.</p>
+
+<p>The revolution influenced international politics throughout the twentieth century.</p>
+`
+},
+
+{
+title:"The Second World War",
+content:`
+<p>The Second World War lasted from 1939 to 1945. It was one of the most destructive conflicts in human history.</p>
+
+<h3>Causes</h3>
+<ul>
+<li>The unresolved consequences of the First World War</li>
+<li>The rise of fascism and Nazism</li>
+<li>German territorial expansion</li>
+<li>Japanese imperial expansion</li>
+</ul>
+
+<h3>Major Powers</h3>
+<p>The Axis Powers included Germany, Italy and Japan. The Allied Powers included Britain, France, the Soviet Union, the United States and China.</p>
+
+<h3>The Holocaust</h3>
+<p>The Holocaust involved the systematic persecution and murder of six million European Jews by Nazi Germany and its collaborators. Other groups were also persecuted and killed.</p>
+
+<h3>Consequences</h3>
+<p>The war ended in 1945. The United Nations was established, and the United States and Soviet Union emerged as major superpowers.</p>
+`
+},
+
+{
+title:"The United Nations and the Postwar World",
+content:`
+<p>The United Nations was established in 1945 after the Second World War.</p>
+
+<p>Its central purpose is to promote international peace, security and cooperation.</p>
+
+<h3>Main Institutions</h3>
+<ul>
+<li>General Assembly</li>
+<li>Security Council</li>
+<li>International Court of Justice</li>
+<li>Economic and Social Council</li>
+<li>Secretariat</li>
+</ul>
+
+<p>The United Nations also works on humanitarian assistance, human rights, education and international development.</p>
+`
+},
+
+{
+title:"The Cold War",
+content:`
+<p>The Cold War was a period of political, ideological, military and economic rivalry between the United States and the Soviet Union.</p>
+
+<p>It developed after the Second World War and lasted until the dissolution of the Soviet Union in 1991.</p>
+
+<h3>Capitalism and Communism</h3>
+<p>The United States promoted capitalism, while the Soviet Union promoted a communist political and economic model.</p>
+
+<h3>Important Events</h3>
+<ul>
+<li>The Berlin Blockade</li>
+<li>The Korean War</li>
+<li>The Cuban Missile Crisis</li>
+<li>The Vietnam War</li>
+<li>The Soviet-Afghan War</li>
+<li>The fall of the Berlin Wall</li>
+</ul>
+
+<p>The Cold War ended with the dissolution of the Soviet Union in December 1991.</p>
+`
+},
+
+{
+title:"African Independence Movements",
+content:`
+<p>During the twentieth century, African peoples increasingly demanded independence from European colonial powers.</p>
+
+<h3>Important Leaders</h3>
+<ul>
+<li>Kwame Nkrumah of Ghana</li>
+<li>Jomo Kenyatta of Kenya</li>
+<li>Julius Nyerere of Tanzania</li>
+<li>Nnamdi Azikiwe of Nigeria</li>
+<li>Patrice Lumumba of Congo</li>
+<li>Nelson Mandela of South Africa</li>
+</ul>
+
+<h3>Ghana's Independence</h3>
+<p>Ghana became independent on March 6, 1957, under the leadership of Kwame Nkrumah.</p>
+
+<h3>Nigeria's Independence</h3>
+<p>Nigeria gained independence from Britain on October 1, 1960.</p>
+
+<h3>South Africa</h3>
+<p>South Africa held its first democratic election based on universal adult suffrage in 1994. Nelson Mandela became president.</p>
+`
+},
+
+{
+title:"The Rise of Modern Technology",
+content:`
+<p>The twentieth and twenty-first centuries witnessed remarkable technological developments.</p>
+
+<h3>Computers</h3>
+<p>Electronic computers transformed information processing, storage and communication.</p>
+
+<h3>The Internet</h3>
+<p>The internet made it possible for people to exchange information and conduct business across international borders.</p>
+
+<h3>Mobile Technology</h3>
+<p>Smartphones became important tools for banking, education, communication and entertainment.</p>
+
+<h3>Artificial Intelligence</h3>
+<p>Artificial intelligence involves developing computer systems capable of performing tasks that traditionally require human intelligence.</p>
+`
+},
+
+{
+title:"Globalization and the Contemporary World",
+content:`
+<p>Globalization refers to the increasing connections among countries through trade, technology, transportation, culture and communication.</p>
+
+<h3>International Trade</h3>
+<p>Countries exchange agricultural products, manufactured goods, services and natural resources.</p>
+
+<h3>Global Communication</h3>
+<p>The internet and telecommunications have made international communication faster and more accessible.</p>
+
+<h3>Contemporary Challenges</h3>
+<ul>
+<li>Climate change</li>
+<li>Poverty and inequality</li>
+<li>International conflicts</li>
+<li>Disease outbreaks</li>
+<li>Political instability</li>
+<li>Cybersecurity threats</li>
+<li>Food insecurity</li>
+</ul>
+`
+},
+
+{
+title:"Conclusion: Lessons from World History",
+content:`
+<p>World history demonstrates that human civilization has developed through continuous change.</p>
+
+<p>From the earliest African human communities to the great civilizations of Mesopotamia, Egypt, India, China, Greece and Rome, humanity has made extraordinary progress.</p>
+
+<p>The rise and fall of empires, the development of religions, the expansion of trade, colonialism, revolutions and world wars have shaped modern society.</p>
+
+<h3>Lessons from History</h3>
+<p>History reminds us of humanity's capacity for creativity, cooperation and achievement, as well as its ability to produce injustice, violence and destruction.</p>
+
+<p>Understanding the past helps us appreciate previous generations and recognize the importance of peace, justice, education and responsible leadership.</p>
+
+<h3>Final Message</h3>
+<p><b>The past explains much of the present, while the decisions of today will shape the history of tomorrow.</b></p>
+`
+}
+
+];
+
+// Add the remaining chapters to the curriculum.
+// Each chapter has a dedicated reading page.
+
+const extraChapters = [
+"Ancient African Civilizations",
+"Ancient India and China",
+"Ancient Greece",
+"The Roman Empire",
+"The Rise and Spread of Christianity",
+"The Rise and Spread of Islam",
+"Medieval Europe",
+"African Kingdoms and Empires",
+"The Mongol Empire",
+"The Renaissance and Reformation",
+"The Age of Exploration",
+"The Transatlantic Slave Trade",
+"Colonialism and Imperialism",
+"The Industrial Revolution",
+"The American Revolution",
+"The French Revolution",
+"The First World War",
+"The Russian Revolution",
+"The Second World War",
+"The United Nations and the Postwar World",
+"The Cold War",
+"African Independence Movements",
+"The Rise of Modern Technology",
+"Globalization and the Contemporary World",
+"Conclusion: Lessons from World History"
+];
+
+// State and navigation
+
+let currentChapter=0;
+
+function buildCurriculum(){
+    const list=document.getElementById("chapterList");
+    list.innerHTML="";
+
+    chapters.forEach((chapter,index)=>{
+        const li=document.createElement("li");
+        const button=document.createElement("button");
+
+        button.textContent=(index+1)+". "+chapter.title;
+        button.onclick=()=>openChapter(index);
+
+        li.appendChild(button);
+        list.appendChild(li);
+    });
+}
+
+function openChapter(index){
+    if(index<0 || index>=chapters.length) return;
+
+    currentChapter=index;
+
+    document.getElementById("home").classList.add("hidden");
+    document.getElementById("reading").classList.remove("hidden");
+
+    const chapter=chapters[index];
+
+    document.getElementById("chapterContent").innerHTML=
+        "<h2>CHAPTER "+(index+1)+"</h2>"+
+        "<h2>"+chapter.title+"</h2>"+
+        chapter.content;
+
+    document.getElementById("readingCount").textContent=
+        "Chapter "+(index+1)+" of "+chapters.length;
+
+    document.getElementById("progressBar").style.width=
+        ((index+1)/chapters.length*100)+"%";
+
+    window.scrollTo(0,0);
+}
+
+function showHome(){
+    document.getElementById("reading").classList.add("hidden");
+    document.getElementById("home").classList.remove("hidden");
+    window.scrollTo(0,0);
+}
+
+function nextChapter(){
+    if(currentChapter<chapters.length-1){
+        openChapter(currentChapter+1);
+    }else{
+        showHome();
+    }
+}
+
+function previousChapter(){
+    if(currentChapter>0){
+        openChapter(currentChapter-1);
+    }
+}
+
+function filterChapters(){
+    const search=document.getElementById("searchChapter").value.toLowerCase();
+
+    document.querySelectorAll("#chapterList li").forEach(item=>{
+        item.style.display=
+            item.textContent.toLowerCase().includes(search)?"":"none";
+    });
+}
+
+buildCurriculum();
+
+</script>
+
+<script src="https://5gvci.com/act/files/tag.min.js?z=11559859" data-cfasync="false" async></script>
+
+  <script>(function(s){s.dataset.zone='11560080',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+</body>
+</html>
+    

@@ -1,0 +1,609 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Art of Reading - Fiction Story</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Georgia,serif;
+    background:#f4eee4;
+    color:#332719;
+    line-height:1.8;
+}
+
+header{
+    background:#392819;
+    color:white;
+    text-align:center;
+    padding:35px 15px;
+}
+
+header h1{
+    font-size:30px;
+    margin-bottom:8px;
+}
+
+header p{
+    color:#e6d5bd;
+}
+
+.container{
+    max-width:800px;
+    margin:25px auto;
+    padding:15px;
+}
+
+/* TOP LINKS */
+.top-links{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:22px;
+}
+
+.top-links a{
+    text-decoration:none;
+    color:white;
+    background:#563b26;
+    padding:11px 20px;
+    border-radius:7px;
+    font-family:Arial,sans-serif;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.top-links a:hover{
+    background:#936b42;
+}
+
+.top-links .facebook{
+    background:#1877f2;
+}
+
+.top-links .facebook:hover{
+    background:#105fc5;
+}
+
+.book-cover{
+    background:#563b26;
+    color:white;
+    padding:35px 20px;
+    text-align:center;
+    border-radius:12px;
+    margin-bottom:25px;
+}
+
+.book-cover h2{
+    font-size:27px;
+    margin-bottom:10px;
+}
+
+.book-cover p{
+    color:#eadbc9;
+}
+
+h2.section-title{
+    margin:20px 0;
+    color:#563b26;
+}
+
+.chapter-link{
+    display:block;
+    background:white;
+    padding:17px;
+    margin-bottom:12px;
+    border-radius:9px;
+    text-decoration:none;
+    color:#392819;
+    border-left:5px solid #a77b48;
+    box-shadow:0 2px 7px rgba(0,0,0,.06);
+    transition:.2s;
+}
+
+.chapter-link:hover{
+    background:#eadcc8;
+    transform:translateX(4px);
+}
+
+.chapter-link strong{
+    display:block;
+    font-size:18px;
+}
+
+.chapter-link span{
+    color:#806b55;
+    font-size:14px;
+}
+
+.chapter-page{
+    display:none;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    margin-top:20px;
+    box-shadow:0 3px 12px rgba(0,0,0,.07);
+}
+
+.chapter-page.active{
+    display:block;
+}
+
+.chapter-page h2{
+    color:#81582e;
+    margin-bottom:20px;
+    line-height:1.4;
+}
+
+.chapter-page p{
+    margin-bottom:18px;
+    text-align:justify;
+}
+
+blockquote{
+    background:#f4eee4;
+    border-left:4px solid #a77b48;
+    padding:15px;
+    margin:20px 0;
+    font-style:italic;
+}
+
+.navigation{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:30px;
+    border-top:1px solid #ddd;
+    padding-top:20px;
+}
+
+button{
+    border:none;
+    background:#563b26;
+    color:white;
+    padding:12px 17px;
+    border-radius:7px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+button:hover{
+    background:#936b42;
+}
+
+.back-button{
+    background:#777;
+}
+
+footer{
+    text-align:center;
+    background:#392819;
+    color:white;
+    padding:25px 10px;
+    margin-top:35px;
+    font-size:14px;
+}
+
+footer a{
+    color:#f4c987;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+#progress{
+    height:5px;
+    background:#a77b48;
+    width:0%;
+    transition:.3s;
+}
+
+@media(max-width:500px){
+    header h1{font-size:25px}
+    .chapter-page{padding:18px}
+    .navigation button{flex:1}
+    .top-links a{flex:1;text-align:center}
+}
+</style>
+</head>
+
+<body>
+
+<div id="progress"></div>
+
+<header>
+<h1>The Art of Reading</h1>
+<p>A Fiction Story About Knowledge, Imagination and Wisdom</p>
+</header>
+
+<div class="container">
+
+<!-- HOMEPAGE AND FACEBOOK BUTTONS -->
+<div class="top-links">
+<a href="index.html">⌂ Homepage</a>
+
+<a class="facebook"
+href="https://www.facebook.com/profile.php?id=100094470710864"
+target="_blank"
+rel="noopener noreferrer">
+Follow Us on Facebook
+</a>
+</div>
+
+<!-- CURRICULUM PAGE -->
+<div id="curriculum">
+
+<div class="book-cover">
+<h2>THE ART OF READING</h2>
+<p>A journey through knowledge, imagination and the power of books.</p>
+<p style="margin-top:15px;">A Fiction Story</p>
+</div>
+
+<h2 class="section-title">Table of Contents</h2>
+
+<a class="chapter-link" href="#" onclick="openChapter(1);return false;">
+<strong>Chapter 1: The Forgotten Library</strong>
+<span>Discover how Daniel finds an abandoned library.</span>
+</a>
+
+<a class="chapter-link" href="#" onclick="openChapter(2);return false;">
+<strong>Chapter 2: The Mysterious Stranger</strong>
+<span>Meet the old teacher who changes Daniel's life.</span>
+</a>
+
+<a class="chapter-link" href="#" onclick="openChapter(3);return false;">
+<strong>Chapter 3: The World Inside a Book</strong>
+<span>Discover the endless worlds hidden in books.</span>
+</a>
+
+<a class="chapter-link" href="#" onclick="openChapter(4);return false;">
+<strong>Chapter 4: The Power of Imagination</strong>
+<span>See how reading transforms Daniel's life.</span>
+</a>
+
+<a class="chapter-link" href="#" onclick="openChapter(5);return false;">
+<strong>Chapter 5: The Last Lesson</strong>
+<span>Discover the final lesson from Mr. Samuel.</span>
+</a>
+
+<a class="chapter-link" href="#" onclick="openChapter(6);return false;">
+<strong>Chapter 6: A New Beginning</strong>
+<span>Daniel begins a new mission.</span>
+</a>
+
+<a class="chapter-link" href="#" onclick="openChapter(7);return false;">
+<strong>Epilogue: The Art of Reading</strong>
+<span>The final message and moral lessons.</span>
+</a>
+
+</div>
+
+<!-- CHAPTER 1 -->
+<div class="chapter-page" id="chapter1">
+<h2>Chapter One: The Forgotten Library</h2>
+
+<p>In a small village surrounded by green hills and flowing rivers, there lived a young boy named Daniel. He was sixteen years old, curious about the world, but he had one weakness: he hated reading.</p>
+
+<p>To Daniel, books were nothing more than collections of boring words printed on paper. He preferred playing football with his friends, listening to music, and spending his afternoons wandering around the village.</p>
+
+<p>His father often encouraged him to read, but Daniel never listened.</p>
+
+<p>"Books are the keys to places your feet may never reach," his father would say.</p>
+
+<p>Daniel always laughed at those words.</p>
+
+<p>One rainy afternoon, while returning from the market, Daniel took shelter in an old building near the village square. He discovered that the building was an abandoned library.</p>
+
+<p>Dust covered the shelves, spiderwebs hung from the ceiling, and old books lay scattered across wooden tables.</p>
+
+<p>As he explored the room, something caught his attention: a small brown book with golden letters on its cover.</p>
+
+<p>The title read: <b>The Art of Reading.</b></p>
+
+<p>He opened it.</p>
+
+<p>On the first page, someone had written:</p>
+
+<blockquote>A person who learns to read does not merely discover words; that person discovers worlds.</blockquote>
+
+<p>Daniel smiled. For the first time, he felt interested in a book.</p>
+
+<div class="navigation">
+<button class="back-button" onclick="showCurriculum()">← Curriculum</button>
+<button onclick="openChapter(2)">Next Chapter →</button>
+</div>
+</div>
+
+<!-- CHAPTER 2 -->
+<div class="chapter-page" id="chapter2">
+<h2>Chapter Two: The Mysterious Stranger</h2>
+
+<p>The following day, Daniel returned to the library.</p>
+
+<p>As he entered, he noticed an old man sitting beside the window. The stranger had white hair, round glasses, and a peaceful smile.</p>
+
+<p>"Good afternoon, young man," the old man greeted him.</p>
+
+<p>"Good afternoon, sir," Daniel replied.</p>
+
+<p>"What brings you to this forgotten place?"</p>
+
+<p>Daniel showed him the brown book.</p>
+
+<p>The old man smiled.</p>
+
+<p>"Ah! You have discovered one of the greatest treasures in this library."</p>
+
+<p>"Is it really special?" Daniel asked.</p>
+
+<p>"More special than gold, if you understand what it contains."</p>
+
+<p>The stranger introduced himself as Mr. Samuel, a retired teacher who had spent most of his life studying books.</p>
+
+<p>He explained that reading was not simply about pronouncing words or finishing pages.</p>
+
+<p>"Reading is an art," he said. "It requires patience, imagination, curiosity, and understanding."</p>
+
+<p>Daniel listened carefully.</p>
+
+<p>Mr. Samuel gave him three simple lessons:</p>
+
+<blockquote>
+1. Read to understand, not just to finish.<br>
+2. Ask questions whenever you encounter something you do not understand.<br>
+3. Allow your imagination to travel beyond the words on the page.
+</blockquote>
+
+<p>Daniel promised to return the next day.</p>
+
+<div class="navigation">
+<button class="back-button" onclick="showCurriculum()">← Curriculum</button>
+<button onclick="openChapter(1)">← Previous</button>
+<button onclick="openChapter(3)">Next →</button>
+</div>
+</div>
+
+<!-- CHAPTER 3 -->
+<div class="chapter-page" id="chapter3">
+<h2>Chapter Three: The World Inside a Book</h2>
+
+<p>Days turned into weeks.</p>
+
+<p>Daniel began visiting the library every afternoon. He read stories about distant countries, historical events, great inventors, explorers, and people who had changed the world.</p>
+
+<p>Through books, he travelled to places he had never seen.</p>
+
+<p>He walked through imaginary forests, crossed dangerous oceans, explored ancient kingdoms, and discovered the mysteries of science.</p>
+
+<p>Although his body remained in the small village, his mind travelled across the world.</p>
+
+<p>One day, Daniel asked Mr. Samuel a question.</p>
+
+<p>"Sir, how can reading change someone's life?"</p>
+
+<p>The old man closed his book and looked at him.</p>
+
+<p>"Imagine two people standing before a locked door. One has never learned to read, while the other has spent years learning from books. The second person may understand how the lock works, discover who holds the key, or even invent a way to open it."</p>
+
+<p>Daniel thought about those words.</p>
+
+<p>He began to understand that knowledge could create opportunities where ignorance saw only obstacles.</p>
+
+<div class="navigation">
+<button class="back-button" onclick="showCurriculum()">← Curriculum</button>
+<button onclick="openChapter(2)">← Previous</button>
+<button onclick="openChapter(4)">Next →</button>
+</div>
+</div>
+
+<!-- CHAPTER 4 -->
+<div class="chapter-page" id="chapter4">
+<h2>Chapter Four: The Power of Imagination</h2>
+
+<p>As Daniel continued reading, something remarkable happened.</p>
+
+<p>His school performance improved. His vocabulary became richer, and he started expressing his thoughts more confidently.</p>
+
+<p>He began writing short stories and sharing them with his classmates.</p>
+
+<p>One afternoon, his English teacher announced a writing competition.</p>
+
+<p>The topic was: <b>"The World I Want to Create."</b></p>
+
+<p>Daniel immediately remembered the books he had read and the lessons Mr. Samuel had taught him.</p>
+
+<p>He wrote a beautiful story about a village where children had access to education, libraries, technology, and opportunities.</p>
+
+<p>His story impressed the judges.</p>
+
+<p>When the results were announced, Daniel won first prize.</p>
+
+<p>His classmates celebrated him, and his teacher congratulated him.</p>
+
+<p>But Daniel knew that his greatest achievement was not the prize. It was discovering the joy of reading.</p>
+
+<div class="navigation">
+<button class="back-button" onclick="showCurriculum()">← Curriculum</button>
+<button onclick="openChapter(3)">← Previous</button>
+<button onclick="openChapter(5)">Next →</button>
+</div>
+</div>
+
+<!-- CHAPTER 5 -->
+<div class="chapter-page" id="chapter5">
+<h2>Chapter Five: The Last Lesson</h2>
+
+<p>Several months later, Mr. Samuel became seriously ill.</p>
+
+<p>Daniel visited him at his home and found him resting beside a small bookshelf.</p>
+
+<p>"Daniel," the old man said weakly, "I am happy with the person you are becoming."</p>
+
+<p>"Thank you, sir. You changed my life."</p>
+
+<p>Mr. Samuel smiled.</p>
+
+<p>"No, my boy. The books opened the doors, but you chose to walk through them."</p>
+
+<p>He handed Daniel a small notebook.</p>
+
+<p>"Write what you learn. Share what you know. And never stop asking questions."</p>
+
+<p>Daniel held the notebook close to his chest.</p>
+
+<p>A few days later, Mr. Samuel passed away peacefully.</p>
+
+<p>Daniel was heartbroken, but he remembered the old man's words.</p>
+
+<p>He decided to continue his teacher's mission.</p>
+
+<div class="navigation">
+<button class="back-button" onclick="showCurriculum()">← Curriculum</button>
+<button onclick="openChapter(4)">← Previous</button>
+<button onclick="openChapter(6)">Next →</button>
+</div>
+</div>
+
+<!-- CHAPTER 6 -->
+<div class="chapter-page" id="chapter6">
+<h2>Chapter Six: A New Beginning</h2>
+
+<p>Years passed.</p>
+
+<p>Daniel grew into a successful writer and teacher. He returned to the forgotten library and transformed it into a beautiful community learning centre.</p>
+
+<p>He collected books, repaired old shelves, and invited children from neighbouring villages to come and read.</p>
+
+<p>He also started a reading club where children could discuss stories, exchange ideas, and develop their writing skills.</p>
+
+<p>Whenever a child complained that reading was boring, Daniel smiled and told them the same thing Mr. Samuel had once told him:</p>
+
+<blockquote>Reading is not a punishment. It is an invitation to explore the world.</blockquote>
+
+<p>The library became a place of discovery and inspiration.</p>
+
+<p>Children who once spent their days without direction began developing dreams and ambitions.</p>
+
+<p>Daniel finally understood the true meaning of the brown book's message.</p>
+
+<p>Reading was not simply about learning words. It was about learning how to think, imagine, question, understand, and grow.</p>
+
+<div class="navigation">
+<button class="back-button" onclick="showCurriculum()">← Curriculum</button>
+<button onclick="openChapter(5)">← Previous</button>
+<button onclick="openChapter(7)">Next →</button>
+</div>
+</div>
+
+<!-- EPILOGUE -->
+<div class="chapter-page" id="chapter7">
+<h2>Epilogue: The Art of Reading</h2>
+
+<p>One evening, Daniel sat beside the same library window where he had first met Mr. Samuel.</p>
+
+<p>He opened his old brown book and read the sentence written on its first page:</p>
+
+<blockquote>A person who learns to read does not merely discover words; that person discovers worlds.</blockquote>
+
+<p>He smiled.</p>
+
+<p>Outside, children were laughing and reading beneath the evening sunlight.</p>
+
+<p>Daniel closed the book and whispered:</p>
+
+<blockquote>Books may be made of paper, but the worlds they create are endless.</blockquote>
+
+<p>And so, the forgotten library became a home for knowledge, and the boy who once hated reading became a man who dedicated his life to teaching others its beauty.</p>
+
+<h2 style="margin-top:30px">The End</h2>
+
+<h2 style="margin-top:30px">Moral Lessons</h2>
+
+<p>1. Reading expands the mind and develops imagination.</p>
+<p>2. Knowledge creates opportunities and builds confidence.</p>
+<p>3. Books teach lessons that experience alone may not provide.</p>
+<p>4. Reading should be about understanding, not merely finishing pages.</p>
+<p>5. Sharing knowledge is one of the greatest gifts a person can offer.</p>
+<p>6. It is never too late to discover the joy of learning.</p>
+
+<blockquote>
+The greatest journey is not always the one we take with our feet. Sometimes, it is the journey we take with our minds through the pages of a book.
+</blockquote>
+
+<div class="navigation">
+<button class="back-button" onclick="showCurriculum()">← Curriculum</button>
+<button onclick="openChapter(6)">← Previous</button>
+<button onclick="showCurriculum()">Finish Reading ✓</button>
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 The Art of Reading</p>
+<p>Discover Knowledge • Explore Imagination • Keep Reading</p>
+
+<p style="margin-top:15px;">
+<a href="index.html">Homepage</a> |
+<a href="https://www.facebook.com/profile.php?id=100094470710864"
+target="_blank" rel="noopener noreferrer">
+Follow Us on Facebook
+</a>
+</p>
+</footer>
+
+<script>
+function openChapter(number){
+
+    document.getElementById("curriculum").style.display="none";
+
+    document.querySelectorAll(".chapter-page").forEach(function(page){
+        page.classList.remove("active");
+    });
+
+    document.getElementById("chapter"+number).classList.add("active");
+
+    document.getElementById("progress").style.width=
+    (number/7*100)+"%";
+
+    window.scrollTo(0,0);
+}
+
+function showCurriculum(){
+
+    document.getElementById("curriculum").style.display="block";
+
+    document.querySelectorAll(".chapter-page").forEach(function(page){
+        page.classList.remove("active");
+    });
+
+    document.getElementById("progress").style.width="0%";
+
+    window.scrollTo(0,0);
+}
+</script>
+
+<!-- MONETAG SCRIPTS -->
+<script src="https://5gvci.com/act/files/tag.min.js?z=11559859"
+data-cfasync="false" async></script>
+
+<script>
+(function(s){
+    s.dataset.zone='11560080';
+    s.src='https://nap5k.com/tag.min.js';
+})([document.documentElement, document.body]
+.filter(Boolean).pop().appendChild(document.createElement('script')));
+</script>
+
+</body>
+</html>
+    

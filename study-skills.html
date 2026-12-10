@@ -1,0 +1,1181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#142d4e">
+<meta name="description" content="A complete educational book teaching students effective study skills, reading techniques, memory improvement and academic success.">
+
+<title>Study Skills - WebBook</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f3f5f8;
+    color:#293443;
+    line-height:1.8;
+}
+
+header{
+    background:#142d4e;
+    color:white;
+    text-align:center;
+    padding:22px 12px;
+}
+
+header h1{
+    font-size:27px;
+}
+
+header p{
+    font-size:14px;
+    color:#dce5f0;
+}
+
+nav{
+    background:#203e65;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    display:inline-block;
+    margin:5px 9px;
+    font-size:14px;
+}
+
+.container{
+    max-width:900px;
+    margin:20px auto;
+    padding:15px;
+}
+
+.hero{
+    background:linear-gradient(135deg,#142d4e,#32618e);
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+    border-radius:12px;
+}
+
+.hero h2{
+    font-size:29px;
+    margin-bottom:12px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    background:#e6a23c;
+    color:#142d4e;
+    padding:11px 18px;
+    border:none;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:bold;
+    cursor:pointer;
+    margin:5px;
+}
+
+.secondary{
+    background:#203e65;
+    color:white;
+}
+
+.card{
+    background:white;
+    padding:23px;
+    margin-top:20px;
+    border-radius:10px;
+    box-shadow:0 2px 9px rgba(0,0,0,.06);
+}
+
+.card h2{
+    color:#142d4e;
+    margin-bottom:12px;
+}
+
+input{
+    width:100%;
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    margin:12px 0;
+    font-size:16px;
+}
+
+.chapter-list{
+    list-style:none;
+}
+
+.chapter-list li{
+    border-bottom:1px solid #eee;
+}
+
+.chapter-list button{
+    width:100%;
+    padding:13px 8px;
+    background:white;
+    border:none;
+    text-align:left;
+    color:#203e65;
+    font-size:15px;
+    cursor:pointer;
+}
+
+.chapter-list button:hover{
+    background:#edf3fa;
+}
+
+.chapter{
+    display:none;
+    background:white;
+    padding:25px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+.chapter.active{
+    display:block;
+}
+
+.chapter h2{
+    color:#142d4e;
+    margin-bottom:15px;
+    line-height:1.5;
+}
+
+.chapter h3{
+    color:#244d79;
+    margin-top:22px;
+    margin-bottom:8px;
+}
+
+.chapter p{
+    margin-bottom:15px;
+    text-align:justify;
+}
+
+.chapter ul,.chapter ol{
+    padding-left:25px;
+    margin-bottom:15px;
+}
+
+.chapter li{
+    margin-bottom:7px;
+}
+
+.tip{
+    background:#edf4fb;
+    border-left:4px solid #32618e;
+    padding:14px;
+    margin:18px 0;
+}
+
+.chapter-navigation{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:20px;
+}
+
+.progress-container{
+    height:7px;
+    background:#ddd;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+.progress-bar{
+    height:7px;
+    width:0;
+    background:#e6a23c;
+    border-radius:10px;
+}
+
+.hidden{
+    display:none;
+}
+
+footer{
+    background:#142d4e;
+    color:white;
+    text-align:center;
+    padding:25px 12px;
+    margin-top:35px;
+}
+
+footer a{
+    color:#f2c16b;
+    text-decoration:none;
+}
+
+@media(max-width:600px){
+    .hero h2{
+        font-size:24px;
+    }
+
+    .chapter{
+        padding:18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>WEBBOOK</h1>
+    <p>Your Online Reading Library</p>
+</header>
+
+<nav>
+    <a href="index.html">Homepage</a>
+    <a href="#" onclick="showHome()">Book Curriculum</a>
+    <a href="https://www.facebook.com/profile.php?id=100094470710864" target="_blank">Follow Us</a>
+</nav>
+
+<div class="container">
+
+<!-- BOOK HOMEPAGE -->
+
+<div id="home">
+
+<div class="hero">
+    <h2>STUDY SKILLS</h2>
+    <p>The Complete Guide to Effective Learning, Better Reading, Memory Improvement and Academic Success.</p>
+
+    <button class="btn" onclick="openChapter(0)">Start Reading</button>
+
+    <button class="btn secondary" onclick="document.getElementById('curriculum').scrollIntoView()">View Chapters</button>
+</div>
+
+<div class="card">
+    <h2>About This Book</h2>
+
+    <p>
+    Study skills are techniques, methods and habits that help students learn effectively, understand information, remember important facts and perform better in examinations.
+    </p>
+
+    <p>
+    Many students spend long hours studying without achieving the results they expect. This often happens because they do not know how to organize their studies, manage their time, concentrate or use effective learning techniques.
+    </p>
+
+    <p>
+    This book provides practical guidance for students, teachers and anyone interested in improving their learning abilities.
+    </p>
+</div>
+
+<div class="card">
+    <h2>What You Will Learn</h2>
+    <ul>
+        <li>How to develop effective study habits.</li>
+        <li>How to read and understand textbooks.</li>
+        <li>How to take useful notes.</li>
+        <li>How to improve memory and concentration.</li>
+        <li>How to manage study time.</li>
+        <li>How to prepare for examinations.</li>
+        <li>How to conduct academic research.</li>
+        <li>How to overcome procrastination.</li>
+    </ul>
+</div>
+
+<div class="card" id="curriculum">
+    <h2>Table of Contents</h2>
+    <p>Select a chapter to begin reading.</p>
+
+    <input type="search" id="searchChapter" placeholder="Search chapters..." oninput="filterChapters()">
+
+    <ul class="chapter-list" id="chapterList"></ul>
+</div>
+
+</div>
+
+<!-- READING AREA -->
+
+<div id="reading" class="hidden">
+
+<div class="card">
+    <button class="btn secondary" onclick="showHome()">← Back to Curriculum</button>
+
+    <p id="readingCount">Chapter 1 of 25</p>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+</div>
+
+<div id="chapterContent" class="chapter active"></div>
+
+<div class="chapter-navigation">
+    <button class="btn secondary" onclick="previousChapter()">← Previous</button>
+    <button class="btn" onclick="showHome()">Curriculum</button>
+    <button class="btn" onclick="nextChapter()">Next →</button>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+    <h3>WEBBOOK</h3>
+    <p>Learn More. Read More. Achieve More.</p>
+    <p><a href="index.html">Visit Homepage</a></p>
+    <p><a href="https://www.facebook.com/profile.php?id=100094470710864" target="_blank">Follow Us on Facebook</a></p>
+    <p>© 2026 WebBook. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+const chapters = [
+
+{
+title:"Introduction to Study Skills",
+content:`
+<p>Study skills are the techniques and methods people use to acquire, understand, organize, remember and apply knowledge. They are essential for students at every level of education.</p>
+
+<p>Learning is not simply about reading textbooks or memorizing information. Effective learning requires concentration, planning, understanding, practice and regular revision.</p>
+
+<h3>Why Study Skills Matter</h3>
+
+<p>Students have different learning abilities. Some understand information quickly, while others need more time and practice. Good study skills help learners make the best use of their available time and resources.</p>
+
+<ul>
+<li>They improve understanding.</li>
+<li>They help students remember information.</li>
+<li>They encourage independent learning.</li>
+<li>They improve examination preparation.</li>
+<li>They develop confidence.</li>
+<li>They reduce unnecessary study stress.</li>
+</ul>
+
+<h3>Developing the Right Attitude</h3>
+
+<p>Successful learning begins with the right attitude. Students should be willing to learn, ask questions, practice regularly and accept corrections.</p>
+
+<div class="tip"><b>Important lesson:</b> Studying effectively is more important than simply spending many hours with a textbook.</div>
+`
+},
+
+{
+title:"Understanding How Learning Works",
+content:`
+<p>Learning is the process through which individuals acquire knowledge, skills, attitudes and experiences. It happens through reading, listening, observing, discussing and practicing.</p>
+
+<h3>The Learning Process</h3>
+
+<p>Effective learning usually involves several stages.</p>
+
+<ol>
+<li><b>Exposure:</b> Encountering new information.</li>
+<li><b>Understanding:</b> Making sense of what has been learned.</li>
+<li><b>Organization:</b> Arranging information in a meaningful way.</li>
+<li><b>Retention:</b> Keeping information in memory.</li>
+<li><b>Application:</b> Using knowledge to solve problems.</li>
+<li><b>Evaluation:</b> Checking how well the information has been understood.</li>
+</ol>
+
+<h3>Active Learning</h3>
+
+<p>Active learning involves participating in the learning process instead of simply receiving information.</p>
+
+<p>Examples include answering questions, solving problems, explaining concepts and practicing what has been taught.</p>
+
+<h3>Passive Learning</h3>
+
+<p>Passive learning involves receiving information without much interaction, such as listening to a lecture without taking notes or thinking about the material.</p>
+
+<p>Passive learning can introduce information, but active learning is particularly useful for checking understanding and improving long-term retention.</p>
+`
+},
+
+{
+title:"Setting Academic Goals",
+content:`
+<p>Academic goals are targets students establish to guide their educational activities. Setting clear goals helps students remain focused and motivated.</p>
+
+<h3>Types of Academic Goals</h3>
+
+<p><b>Short-term goals:</b> These are targets that can be achieved within a short period, such as completing an assignment or studying a chapter.</p>
+
+<p><b>Long-term goals:</b> These are larger objectives, such as graduating, obtaining a degree or developing professional skills.</p>
+
+<h3>The SMART Goal Method</h3>
+
+<ul>
+<li><b>Specific:</b> Clearly identify what you want to achieve.</li>
+<li><b>Measurable:</b> Establish how progress will be evaluated.</li>
+<li><b>Achievable:</b> Set realistic targets.</li>
+<li><b>Relevant:</b> Ensure the goal supports your education.</li>
+<li><b>Time-bound:</b> Give yourself a deadline.</li>
+</ul>
+
+<div class="tip">Example: Instead of saying "I want to improve in mathematics," set a target to complete ten mathematics problems every day for four weeks.</div>
+`
+},
+
+{
+title:"Developing Effective Study Habits",
+content:`
+<p>Study habits are the regular activities and behaviours students practice when learning. Good study habits make education more organized and productive.</p>
+
+<h3>Examples of Good Study Habits</h3>
+
+<ul>
+<li>Studying at a consistent time.</li>
+<li>Keeping study materials organized.</li>
+<li>Completing assignments early.</li>
+<li>Reviewing previous lessons regularly.</li>
+<li>Asking questions when confused.</li>
+<li>Practicing exercises after learning.</li>
+<li>Avoiding unnecessary distractions.</li>
+</ul>
+
+<h3>Creating a Study Routine</h3>
+
+<p>A study routine helps students develop consistency. Choose a suitable time, establish a quiet study location and identify the subjects that require attention.</p>
+
+<p>Begin with manageable study sessions and gradually increase your learning activities.</p>
+
+<h3>Consistency Is Important</h3>
+
+<p>Studying regularly is generally more effective than waiting until examinations are approaching before opening textbooks.</p>
+`
+},
+
+{
+title:"Time Management for Students",
+content:`
+<p>Time management is the ability to plan and control how time is used. It is one of the most important skills for academic success.</p>
+
+<h3>Why Time Management Matters</h3>
+
+<p>Students often have several responsibilities, including attending classes, completing assignments, studying and participating in other activities.</p>
+
+<p>Without proper planning, these responsibilities can become difficult to manage.</p>
+
+<h3>Effective Time Management Techniques</h3>
+
+<ul>
+<li>Create a daily timetable.</li>
+<li>Identify important academic tasks.</li>
+<li>Set deadlines for assignments.</li>
+<li>Divide large tasks into smaller activities.</li>
+<li>Avoid unnecessary interruptions.</li>
+<li>Include time for rest.</li>
+</ul>
+
+<h3>The Pomodoro Technique</h3>
+
+<p>The Pomodoro Technique is a time-management method that divides work into focused sessions followed by short breaks.</p>
+
+<p>A common approach is to study for 25 minutes and take a 5-minute break. After several sessions, take a longer break.</p>
+
+<p>Students can adjust the session length according to their concentration and the nature of their work.</p>
+`
+},
+
+{
+title:"Creating a Personal Study Timetable",
+content:`
+<p>A study timetable is a schedule that shows when students will study particular subjects or complete academic activities.</p>
+
+<h3>How to Create a Timetable</h3>
+
+<ol>
+<li>List all your subjects.</li>
+<li>Identify difficult subjects that need additional attention.</li>
+<li>Write down your available study hours.</li>
+<li>Assign subjects to suitable time periods.</li>
+<li>Include breaks and revision periods.</li>
+<li>Review the timetable regularly.</li>
+</ol>
+
+<h3>Example of a Daily Study Plan</h3>
+
+<ul>
+<li>5:00 PM – 5:30 PM: Review classroom lessons.</li>
+<li>5:30 PM – 6:15 PM: Mathematics.</li>
+<li>6:15 PM – 6:30 PM: Break.</li>
+<li>6:30 PM – 7:15 PM: English Language.</li>
+<li>7:15 PM – 7:30 PM: Break.</li>
+<li>7:30 PM – 8:00 PM: Science revision.</li>
+</ul>
+
+<p>A timetable should be realistic. It should support learning rather than create unnecessary pressure.</p>
+`
+},
+
+{
+title:"Effective Reading Skills",
+content:`
+<p>Reading is one of the most important academic skills. It allows students to obtain information, understand ideas and develop knowledge.</p>
+
+<h3>Reading for Different Purposes</h3>
+
+<p><b>Skimming:</b> Quickly reading a passage to understand its general meaning.</p>
+
+<p><b>Scanning:</b> Searching for particular information, such as dates, names or definitions.</p>
+
+<p><b>Intensive reading:</b> Reading carefully to understand details and important arguments.</p>
+
+<p><b>Extensive reading:</b> Reading longer materials to develop general knowledge and language skills.</p>
+
+<h3>How to Read Effectively</h3>
+
+<ul>
+<li>Identify the purpose of reading.</li>
+<li>Preview the headings and subheadings.</li>
+<li>Pay attention to important ideas.</li>
+<li>Look up unfamiliar words.</li>
+<li>Ask questions while reading.</li>
+<li>Summarize what you have read.</li>
+</ul>
+`
+},
+
+{
+title:"The SQ3R Reading Method",
+content:`
+<p>SQ3R is a reading strategy designed to help students understand and remember information from textbooks.</p>
+
+<h3>The Five Steps</h3>
+
+<p><b>1. Survey</b></p>
+<p>Preview the chapter by looking at its title, headings, pictures, diagrams and summary.</p>
+
+<p><b>2. Question</b></p>
+<p>Turn headings into questions that you want the chapter to answer.</p>
+
+<p><b>3. Read</b></p>
+<p>Read the material carefully while looking for answers to your questions.</p>
+
+<p><b>4. Recite</b></p>
+<p>Explain the information in your own words without constantly looking at the textbook.</p>
+
+<p><b>5. Review</b></p>
+<p>Return to the material and check your understanding. Review important ideas regularly.</p>
+
+<div class="tip">The SQ3R method encourages active reading instead of simply moving your eyes across textbook pages.</div>
+`
+},
+
+{
+title:"Note-Taking Skills",
+content:`
+<p>Note-taking is the process of recording important information from lectures, textbooks and other learning materials.</p>
+
+<p>Good notes help students remember lessons and prepare for examinations.</p>
+
+<h3>Why Note-Taking Is Important</h3>
+
+<ul>
+<li>It helps organize information.</li>
+<li>It encourages active listening.</li>
+<li>It makes revision easier.</li>
+<li>It helps identify important concepts.</li>
+</ul>
+
+<h3>Effective Note-Taking Methods</h3>
+
+<p><b>The Cornell Method:</b> Divide a page into a main note section, a smaller cue column and a summary section.</p>
+
+<p><b>Outline Method:</b> Organize information using headings, subheadings and supporting points.</p>
+
+<p><b>Mind Mapping:</b> Represent information visually using a central topic and connected ideas.</p>
+
+<p><b>Charting Method:</b> Arrange information into columns and rows to compare related facts.</p>
+
+<h3>Tips for Better Notes</h3>
+
+<p>Use headings, short phrases, clear handwriting and appropriate abbreviations. Review your notes after class.</p>
+`
+},
+
+{
+title:"Memory Improvement Techniques",
+content:`
+<p>Memory is the ability to encode, store and retrieve information. It plays an important role in learning and academic performance.</p>
+
+<h3>Types of Memory</h3>
+
+<p><b>Short-term memory:</b> Holds a limited amount of information temporarily.</p>
+
+<p><b>Long-term memory:</b> Stores information over extended periods.</p>
+
+<h3>How to Improve Memory</h3>
+
+<ul>
+<li>Practice active recall.</li>
+<li>Review information regularly.</li>
+<li>Connect new ideas with existing knowledge.</li>
+<li>Use examples and associations.</li>
+<li>Explain lessons in your own words.</li>
+<li>Get sufficient sleep.</li>
+<li>Practice solving questions.</li>
+</ul>
+
+<h3>Mnemonic Techniques</h3>
+
+<p>Mnemonics are memory aids that help people remember information through abbreviations, patterns, associations or memorable phrases.</p>
+
+<p>For example, students can create an acronym from the first letters of a list they need to remember.</p>
+`
+},
+
+{
+title:"Concentration and Focus",
+content:`
+<p>Concentration is the ability to direct attention toward a particular activity. Good concentration helps students understand information and complete tasks.</p>
+
+<h3>Common Causes of Poor Concentration</h3>
+
+<ul>
+<li>Noise and interruptions.</li>
+<li>Mobile phone notifications.</li>
+<li>Fatigue.</li>
+<li>Hunger and discomfort.</li>
+<li>Unorganized study materials.</li>
+<li>Unclear learning objectives.</li>
+</ul>
+
+<h3>How to Improve Focus</h3>
+
+<p>Choose a comfortable and quiet study environment. Keep unnecessary devices away and decide what you want to accomplish before beginning.</p>
+
+<p>Break difficult assignments into smaller activities and take appropriate breaks.</p>
+
+<h3>Managing Digital Distractions</h3>
+
+<p>Social media, games and unnecessary internet browsing can interrupt learning.</p>
+
+<p>Use your phone for educational purposes when necessary, but avoid constantly checking notifications during study sessions.</p>
+`
+},
+
+{
+title:"Critical Thinking and Problem Solving",
+content:`
+<p>Critical thinking is the ability to examine information carefully, evaluate evidence and reach reasonable conclusions.</p>
+
+<h3>Characteristics of Critical Thinking</h3>
+
+<ul>
+<li>Asking meaningful questions.</li>
+<li>Examining evidence.</li>
+<li>Identifying assumptions.</li>
+<li>Comparing different viewpoints.</li>
+<li>Recognizing errors in reasoning.</li>
+<li>Drawing logical conclusions.</li>
+</ul>
+
+<h3>Problem-Solving Skills</h3>
+
+<p>Problem-solving involves identifying a challenge, understanding its causes, considering possible solutions and evaluating the results.</p>
+
+<p>Students can improve these skills through mathematics, scientific experiments, discussions and practical exercises.</p>
+`
+},
+
+{
+title:"Motivation and Self-Discipline",
+content:`
+<p>Motivation is the desire or willingness to work toward a goal. Self-discipline is the ability to continue working even when motivation becomes weak.</p>
+
+<h3>Sources of Motivation</h3>
+
+<p>Students may be motivated by personal ambition, career goals, family expectations, curiosity and the desire to develop useful skills.</p>
+
+<h3>Building Self-Discipline</h3>
+
+<ul>
+<li>Establish clear goals.</li>
+<li>Follow a realistic timetable.</li>
+<li>Begin tasks without unnecessary delay.</li>
+<li>Measure your progress.</li>
+<li>Celebrate genuine achievements.</li>
+<li>Continue even when learning becomes difficult.</li>
+</ul>
+
+<p>Successful students understand that consistent effort is important even when immediate results are not visible.</p>
+`
+},
+
+{
+title:"Overcoming Procrastination",
+content:`
+<p>Procrastination is the habit of delaying tasks that should be completed. It can reduce productivity and increase academic pressure.</p>
+
+<h3>Causes of Procrastination</h3>
+
+<ul>
+<li>Fear of failure.</li>
+<li>Lack of motivation.</li>
+<li>Unclear instructions.</li>
+<li>Distractions.</li>
+<li>Feeling overwhelmed.</li>
+<li>Poor time management.</li>
+</ul>
+
+<h3>How to Overcome It</h3>
+
+<p>Start with a small task instead of waiting for the perfect moment.</p>
+
+<p>Divide large assignments into manageable steps and establish deadlines.</p>
+
+<p>Remove distractions and focus on completing one activity at a time.</p>
+
+<div class="tip">A useful principle is to begin with five minutes of focused work. Starting is often the hardest part.</div>
+`
+},
+
+{
+title:"Preparing for Examinations",
+content:`
+<p>Examination preparation involves reviewing lessons, understanding important concepts and practicing questions before an assessment.</p>
+
+<h3>How to Prepare</h3>
+
+<ol>
+<li>Know the subjects and topics to be examined.</li>
+<li>Prepare a revision timetable.</li>
+<li>Review class notes and textbooks.</li>
+<li>Practice past examination questions.</li>
+<li>Identify areas of weakness.</li>
+<li>Ask teachers for clarification.</li>
+<li>Get adequate rest before examinations.</li>
+</ol>
+
+<h3>Avoid Last-Minute Preparation</h3>
+
+<p>Waiting until the final day to study can create unnecessary stress and limit the time available for understanding difficult topics.</p>
+
+<p>Begin preparation early and review information consistently.</p>
+`
+},
+
+{
+title:"Examination Techniques",
+content:`
+<p>Knowing how to answer examination questions is an important academic skill.</p>
+
+<h3>Before Answering</h3>
+
+<p>Read the instructions carefully. Check how many questions you must answer and identify the marks allocated to each question.</p>
+
+<h3>Understanding Question Words</h3>
+
+<ul>
+<li><b>Define:</b> Give the meaning of a term.</li>
+<li><b>Explain:</b> Make an idea clear using details.</li>
+<li><b>Describe:</b> Provide relevant characteristics.</li>
+<li><b>Compare:</b> Identify similarities and differences.</li>
+<li><b>Discuss:</b> Examine a topic from relevant viewpoints.</li>
+<li><b>Evaluate:</b> Make a judgment supported by reasons.</li>
+<li><b>List:</b> Provide the required points.</li>
+</ul>
+
+<h3>During the Examination</h3>
+
+<p>Manage your time carefully. Answer questions clearly and organize longer responses into paragraphs.</p>
+
+<p>Leave time to review your answers before submitting your paper.</p>
+`
+},
+
+{
+title:"Managing Examination Anxiety",
+content:`
+<p>Examination anxiety is the worry or nervousness some students experience before or during examinations.</p>
+
+<h3>Possible Causes</h3>
+
+<ul>
+<li>Fear of failure.</li>
+<li>Insufficient preparation.</li>
+<li>Pressure from family or society.</li>
+<li>Previous disappointing results.</li>
+<li>Uncertainty about examination questions.</li>
+</ul>
+
+<h3>Managing Anxiety</h3>
+
+<p>Prepare early, practice questions and develop a realistic study plan.</p>
+
+<p>Use slow breathing exercises when feeling tense. Maintain healthy routines and avoid comparing your progress unnecessarily with other students.</p>
+
+<p>If anxiety becomes overwhelming or seriously affects daily life, seek support from a trusted teacher, counselor or qualified professional.</p>
+`
+},
+
+{
+title:"Group Study and Collaborative Learning",
+content:`
+<p>Group study is a learning method in which students work together to understand subjects, exchange ideas and solve problems.</p>
+
+<h3>Advantages</h3>
+
+<ul>
+<li>Students share knowledge.</li>
+<li>Difficult topics can be explained differently.</li>
+<li>Group discussions encourage critical thinking.</li>
+<li>Students can practice answering questions.</li>
+<li>Learning can become more engaging.</li>
+</ul>
+
+<h3>How to Organize a Study Group</h3>
+
+<p>Choose serious participants, agree on a topic and establish clear objectives.</p>
+
+<p>Give members opportunities to explain concepts and ask questions.</p>
+
+<h3>Possible Challenges</h3>
+
+<p>Group study can become unproductive when participants discuss unrelated subjects or depend on others to complete their work.</p>
+
+<p>Keep discussions focused and allow time for individual study.</p>
+`
+},
+
+{
+title:"Using Libraries and Learning Resources",
+content:`
+<p>Libraries provide access to books, journals, newspapers, reference materials and digital learning resources.</p>
+
+<h3>Types of Learning Resources</h3>
+
+<ul>
+<li>Textbooks.</li>
+<li>Dictionaries.</li>
+<li>Encyclopedias.</li>
+<li>Academic journals.</li>
+<li>Research papers.</li>
+<li>Educational websites.</li>
+<li>Digital libraries.</li>
+</ul>
+
+<h3>Using Resources Effectively</h3>
+
+<p>Choose materials that are relevant to your subject and learning objectives.</p>
+
+<p>Check the author's qualifications, publication date, evidence and reliability before using information.</p>
+
+<p>Keep a record of useful sources for assignments and research projects.</p>
+`
+},
+
+{
+title:"Research and Information Literacy",
+content:`
+<p>Research is the systematic process of investigating a question or problem to obtain reliable information and develop understanding.</p>
+
+<h3>Steps in Academic Research</h3>
+
+<ol>
+<li>Choose a research topic.</li>
+<li>Develop a research question.</li>
+<li>Identify reliable sources.</li>
+<li>Collect relevant information.</li>
+<li>Evaluate the evidence.</li>
+<li>Organize your findings.</li>
+<li>Present your conclusions.</li>
+<li>Provide appropriate references.</li>
+</ol>
+
+<h3>Information Literacy</h3>
+
+<p>Information literacy is the ability to identify, locate, evaluate and use information effectively.</p>
+
+<h3>Avoiding Plagiarism</h3>
+
+<p>Plagiarism occurs when someone presents another person's words, ideas or work as their own without proper acknowledgment.</p>
+
+<p>Students should use their own explanations, acknowledge sources and follow the required referencing style.</p>
+`
+},
+
+{
+title:"Writing Assignments and Academic Essays",
+content:`
+<p>Academic writing is the formal presentation of ideas, research and arguments in written form.</p>
+
+<h3>Structure of an Academic Essay</h3>
+
+<p><b>Introduction:</b> Introduces the topic, provides background information and presents the central argument or purpose.</p>
+
+<p><b>Body:</b> Explains the main ideas using paragraphs, evidence, examples and logical arguments.</p>
+
+<p><b>Conclusion:</b> Summarizes the important points and provides a final statement.</p>
+
+<h3>Writing Tips</h3>
+
+<ul>
+<li>Understand the assignment question.</li>
+<li>Research the topic.</li>
+<li>Prepare an outline.</li>
+<li>Write clear paragraphs.</li>
+<li>Use appropriate evidence.</li>
+<li>Check grammar and spelling.</li>
+<li>Provide references.</li>
+</ul>
+`
+},
+
+{
+title:"Using Technology for Effective Learning",
+content:`
+<p>Technology has transformed education by making learning materials more accessible.</p>
+
+<h3>Educational Technology</h3>
+
+<p>Students can use computers, smartphones, tablets and the internet to access educational information.</p>
+
+<h3>Useful Digital Learning Activities</h3>
+
+<ul>
+<li>Watching educational videos.</li>
+<li>Attending online classes.</li>
+<li>Using digital libraries.</li>
+<li>Practicing with educational applications.</li>
+<li>Creating digital notes.</li>
+<li>Participating in online discussions.</li>
+</ul>
+
+<h3>Responsible Technology Use</h3>
+
+<p>Students should evaluate online information carefully, protect their privacy and avoid using technology in ways that interfere with their studies.</p>
+
+<p>Artificial intelligence can help explain concepts and provide practice questions, but students should verify information and develop their own understanding instead of submitting generated work dishonestly.</p>
+`
+},
+
+{
+title:"Healthy Lifestyle and Academic Performance",
+content:`
+<p>Good health supports effective learning. Physical well-being, mental well-being and healthy daily routines can influence concentration, energy and academic performance.</p>
+
+<h3>Sleep</h3>
+
+<p>Adequate sleep supports memory, attention and learning. Students should maintain regular sleeping routines.</p>
+
+<h3>Nutrition</h3>
+
+<p>Eating balanced meals and drinking sufficient water helps support general health and concentration.</p>
+
+<h3>Physical Activity</h3>
+
+<p>Regular physical activity supports physical and mental well-being. Students can include walking, stretching and other suitable exercises in their routines.</p>
+
+<h3>Rest and Recreation</h3>
+
+<p>Continuous studying without breaks can become exhausting. Rest and enjoyable activities help maintain a balanced lifestyle.</p>
+`
+},
+
+{
+title:"Learning from Mistakes and Improving Performance",
+content:`
+<p>Mistakes are a natural part of learning. They provide opportunities to identify weaknesses and improve understanding.</p>
+
+<h3>How to Learn from Mistakes</h3>
+
+<ol>
+<li>Identify the question or task you answered incorrectly.</li>
+<li>Understand why the answer was incorrect.</li>
+<li>Review the relevant lesson.</li>
+<li>Practice similar questions.</li>
+<li>Check whether your understanding has improved.</li>
+</ol>
+
+<h3>Accepting Feedback</h3>
+
+<p>Teachers and other learners can provide useful feedback. Students should listen carefully and use constructive criticism to improve.</p>
+
+<p>Academic progress is not always immediate. Regular practice and willingness to improve are essential.</p>
+`
+},
+
+{
+title:"Building Lifelong Learning Skills",
+content:`
+<p>Learning does not end when a person graduates from school. Lifelong learning involves continuously acquiring knowledge and skills throughout life.</p>
+
+<h3>Why Lifelong Learning Matters</h3>
+
+<p>The world changes continuously. New technologies, industries and professional requirements create opportunities and challenges.</p>
+
+<p>People who continue learning can adapt to new situations and develop their abilities.</p>
+
+<h3>How to Become a Lifelong Learner</h3>
+
+<ul>
+<li>Read books regularly.</li>
+<li>Take educational courses.</li>
+<li>Develop new professional skills.</li>
+<li>Learn from experienced people.</li>
+<li>Explore new ideas.</li>
+<li>Practice critical thinking.</li>
+<li>Remain curious.</li>
+</ul>
+
+<p>Education should be viewed as a continuous journey rather than an activity limited to the classroom.</p>
+`
+},
+
+{
+title:"Conclusion: The Road to Academic Success",
+content:`
+<p>Study skills are essential tools for effective education. They help students manage their time, understand information, improve memory, develop concentration and prepare for examinations.</p>
+
+<p>However, academic success does not depend on one technique alone. It requires a combination of discipline, consistency, curiosity, planning and a willingness to improve.</p>
+
+<h3>Important Lessons from This Book</h3>
+
+<ul>
+<li>Set clear academic goals.</li>
+<li>Develop consistent study habits.</li>
+<li>Manage your time wisely.</li>
+<li>Read actively and take useful notes.</li>
+<li>Review information regularly.</li>
+<li>Practice solving problems.</li>
+<li>Prepare for examinations early.</li>
+<li>Maintain a healthy lifestyle.</li>
+<li>Learn from mistakes.</li>
+<li>Never stop learning.</li>
+</ul>
+
+<h3>Final Message</h3>
+
+<p>Every student has the opportunity to improve. Academic success is not simply about being naturally intelligent; it is also about developing effective habits and using the right learning strategies.</p>
+
+<p><b>Remember: Successful learning is built through consistent effort, effective study habits and the determination to keep improving.</b></p>
+`
+}
+
+];
+
+// Navigation functions
+
+let currentChapter=0;
+
+function buildCurriculum(){
+
+    const list=document.getElementById("chapterList");
+
+    list.innerHTML="";
+
+    chapters.forEach((chapter,index)=>{
+
+        const li=document.createElement("li");
+        const button=document.createElement("button");
+
+        button.textContent=(index+1)+". "+chapter.title;
+
+        button.onclick=()=>openChapter(index);
+
+        li.appendChild(button);
+
+        list.appendChild(li);
+
+    });
+
+}
+
+function openChapter(index){
+
+    if(index<0 || index>=chapters.length)return;
+
+    currentChapter=index;
+
+    document.getElementById("home").classList.add("hidden");
+
+    document.getElementById("reading").classList.remove("hidden");
+
+    const chapter=chapters[index];
+
+    document.getElementById("chapterContent").innerHTML=
+        "<h2>CHAPTER "+(index+1)+"</h2>"+
+        "<h2>"+chapter.title+"</h2>"+
+        chapter.content;
+
+    document.getElementById("readingCount").textContent=
+        "Chapter "+(index+1)+" of "+chapters.length;
+
+    document.getElementById("progressBar").style.width=
+        ((index+1)/chapters.length*100)+"%";
+
+    window.scrollTo(0,0);
+
+}
+
+function showHome(){
+
+    document.getElementById("reading").classList.add("hidden");
+
+    document.getElementById("home").classList.remove("hidden");
+
+    window.scrollTo(0,0);
+
+}
+
+function nextChapter(){
+
+    if(currentChapter<chapters.length-1){
+
+        openChapter(currentChapter+1);
+
+    }else{
+
+        showHome();
+
+    }
+
+}
+
+function previousChapter(){
+
+    if(currentChapter>0){
+
+        openChapter(currentChapter-1);
+
+    }
+
+}
+
+function filterChapters(){
+
+    const search=document.getElementById("searchChapter").value.toLowerCase();
+
+    document.querySelectorAll("#chapterList li").forEach(item=>{
+
+        item.style.display=
+            item.textContent.toLowerCase().includes(search)?"":"none";
+
+    });
+
+}
+
+buildCurriculum();
+
+</script>
+
+  <script>(function(s){s.dataset.zone='11560080',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+  <script src="https://5gvci.com/act/files/tag.min.js?z=11559859" data-cfasync="false" async></script>
+
+</body>
+</html>
+    

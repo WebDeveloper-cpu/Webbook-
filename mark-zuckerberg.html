@@ -1,0 +1,1804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b50">
+<meta name="description" content="Read the biography of Mark Zuckerberg, founder of Facebook, in 12 detailed chapters.">
+
+<title>Mark Zuckerberg Biography - WebBook</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Georgia,serif;
+    background:#f1f4f8;
+    color:#252525;
+    line-height:1.8;
+}
+
+header{
+    background:#102b50;
+    color:white;
+    text-align:center;
+    padding:35px 15px;
+}
+
+header h1{
+    font-size:27px;
+    margin-bottom:8px;
+}
+
+header p{
+    color:#dce8f8;
+}
+
+.container{
+    max-width:850px;
+    margin:25px auto;
+    padding:15px;
+}
+
+.cover{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 3px 12px #0001;
+}
+
+.cover h2{
+    color:#102b50;
+    margin-bottom:12px;
+}
+
+.cover img{
+    width:100%;
+    max-width:350px;
+    height:230px;
+    object-fit:cover;
+    border-radius:10px;
+    margin:15px 0;
+}
+
+.curriculum{
+    background:white;
+    padding:20px;
+    margin-top:20px;
+    border-radius:12px;
+}
+
+.curriculum h2{
+    color:#102b50;
+    margin-bottom:15px;
+}
+
+.chapter-btn{
+    display:block;
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    background:#e9f1fb;
+    border:1px solid #cbdcf0;
+    border-radius:7px;
+    color:#102b50;
+    font-size:15px;
+    text-align:left;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.chapter-btn:hover{
+    background:#102b50;
+    color:white;
+}
+
+.story{
+    display:none;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 3px 12px #0001;
+}
+
+.story h2{
+    color:#102b50;
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.story h3{
+    color:#205b91;
+    margin:20px 0 8px;
+}
+
+.story p{
+    margin-bottom:15px;
+    text-align:justify;
+}
+
+.story ul{
+    margin:10px 0 20px 25px;
+}
+
+.navigation{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.navigation button{
+    flex:1;
+    min-width:100px;
+    padding:12px;
+    border:none;
+    border-radius:7px;
+    background:#102b50;
+    color:white;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.navigation button:hover{
+    background:#2466a5;
+}
+
+.home-btn{
+    background:#555 !important;
+}
+
+footer{
+    background:#102b50;
+    color:white;
+    text-align:center;
+    padding:25px 15px;
+    margin-top:30px;
+}
+
+.footer-buttons{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:18px;
+}
+
+.footer-buttons a{
+    display:inline-block;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:7px;
+    font-family:Arial,sans-serif;
+    font-weight:bold;
+    color:white;
+    background:#1877f2;
+}
+
+.footer-buttons a:hover{
+    opacity:.8;
+}
+
+.footer-buttons .home-link{
+    background:white;
+    color:#102b50;
+}
+
+@media(max-width:600px){
+    header h1{
+        font-size:22px;
+    }
+
+    .story{
+        padding:18px;
+    }
+
+    .story h2{
+        font-size:21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>THE STORY OF MARK ZUCKERBERG</h1>
+    <p>From a Young Computer Programmer to the Founder of Facebook</p>
+</header>
+
+<div class="container">
+
+<!-- HOMEPAGE -->
+
+<section class="cover" id="homepage">
+
+    <h2>Biography of Mark Zuckerberg</h2>
+
+    <img
+    src="mark.jpeg"
+    alt="Mark Zuckerberg">
+
+    <p>
+    This is the inspiring biography of Mark Zuckerberg,
+    the American technology entrepreneur who co-founded
+    Facebook and helped transform how people communicate
+    across the world.
+    </p>
+
+    <p>
+    Discover his childhood, education, early interest in
+    computers, the creation of Facebook, his challenges,
+    achievements and influence on modern technology.
+    </p>
+
+    <button class="navigation"
+    style="width:100%;border:none;background:#102b50;color:white;padding:14px;border-radius:7px;cursor:pointer;justify-content:center;"
+    onclick="openChapter(0)">
+    Start Reading
+    </button>
+
+</section>
+
+<!-- CURRICULUM -->
+
+<section class="curriculum" id="curriculum">
+
+<h2>Biography Curriculum</h2>
+
+<button class="chapter-btn" onclick="openChapter(0)">Chapter 1: Early Life and Childhood</button>
+
+<button class="chapter-btn" onclick="openChapter(1)">Chapter 2: Education and Interest in Computers</button>
+
+<button class="chapter-btn" onclick="openChapter(2)">Chapter 3: The Beginning of His Programming Journey</button>
+
+<button class="chapter-btn" onclick="openChapter(3)">Chapter 4: The Birth of Facebook</button>
+
+<button class="chapter-btn" onclick="openChapter(4)">Chapter 5: Harvard and the Facebook Revolution</button>
+
+<button class="chapter-btn" onclick="openChapter(5)">Chapter 6: Leaving Harvard and Building a Company</button>
+
+<button class="chapter-btn" onclick="openChapter(6)">Chapter 7: Facebook's Global Expansion</button>
+
+<button class="chapter-btn" onclick="openChapter(7)">Chapter 8: Challenges and Controversies</button>
+
+<button class="chapter-btn" onclick="openChapter(8)">Chapter 9: Marriage, Family and Personal Life</button>
+
+<button class="chapter-btn" onclick="openChapter(9)">Chapter 10: Meta and the Future of Technology</button>
+
+<button class="chapter-btn" onclick="openChapter(10)">Chapter 11: Achievements and Legacy</button>
+
+<button class="chapter-btn" onclick="openChapter(11)">Chapter 12: Lessons from His Life</button>
+
+</section>
+
+<!-- CHAPTER 1 -->
+
+<section class="story">
+<h2>Chapter 1: Early Life and Childhood</h2>
+
+<p>
+Mark Elliot Zuckerberg was born on May 14, 1984, in White Plains, New York, United States. He grew up in a family that valued education, learning and intellectual development.
+</p>
+
+<p>
+His father, Edward Zuckerberg, worked as a dentist, while his mother, Karen Zuckerberg, worked as a psychiatrist before focusing more on raising the family. Mark grew up with three sisters: Randi, Donna and Arielle.
+</p>
+
+<p>
+From an early age, Mark demonstrated curiosity about how things worked. He enjoyed learning, solving problems and exploring new ideas. Unlike many children who spent most of their time playing ordinary games, Mark developed a strong interest in technology and computers.
+</p>
+
+<p>
+His family supported his interests and encouraged him to learn. This support helped create an environment where his curiosity could grow.
+</p>
+
+<h3>A Childhood Full of Curiosity</h3>
+
+<p>
+Mark was particularly interested in mathematics, science and programming. His interest in computers was not simply about using technology. He wanted to understand how computer programs worked and how he could create his own.
+</p>
+
+<p>
+This curiosity eventually became the foundation of his journey into the world of technology.
+</p>
+</section>
+
+<!-- CHAPTER 2 -->
+
+<section class="story">
+<h2>Chapter 2: Education and Interest in Computers</h2>
+
+<p>
+Mark Zuckerberg attended Ardsley High School before transferring to Phillips Exeter Academy, a prestigious boarding school in New Hampshire.
+</p>
+
+<p>
+At school, he performed well academically and developed interests in mathematics, science, classical languages and computer programming.
+</p>
+
+<p>
+He was not only interested in studying textbooks. He also enjoyed practical projects that allowed him to apply what he learned.
+</p>
+
+<h3>Discovering the Power of Programming</h3>
+
+<p>
+As his computer knowledge increased, Mark began understanding that programming could be used to solve real-life problems.
+</p>
+
+<p>
+He experimented with software development and started creating programs that could perform useful tasks.
+</p>
+
+<p>
+His parents recognized his interest and arranged for him to receive additional computer programming lessons.
+</p>
+
+<p>
+His education helped him develop the technical and intellectual abilities that would later become important in building Facebook.
+</p>
+</section>
+
+<!-- CHAPTER 3 -->
+
+<section class="story">
+<h2>Chapter 3: The Beginning of His Programming Journey</h2>
+
+<p>
+Before Facebook became famous, Mark Zuckerberg had already demonstrated an impressive ability to develop computer programs.
+</p>
+
+<p>
+One of his early projects was a software application called ZuckNet. He created it to help his family communicate between different parts of their home and his father's dental office.
+</p>
+
+<p>
+ZuckNet allowed messages to be sent between computers, making communication easier.
+</p>
+
+<p>
+Another notable project was Synapse, a music recommendation program that learned about users' musical preferences.
+</p>
+
+<p>
+The program attracted attention from major technology companies, including Microsoft and AOL.
+</p>
+
+<h3>What These Projects Revealed</h3>
+
+<p>
+These early projects demonstrated that Mark was interested in creating technology that could connect people and make everyday activities easier.
+</p>
+
+<p>
+Although he was still young, he was already developing the mindset of a software entrepreneur.
+</p>
+
+<p>
+His early programming experiences prepared him for the much bigger project that would eventually change his life.
+</p>
+</section>
+
+<!-- CHAPTER 4 -->
+
+<section class="story">
+<h2>Chapter 4: The Birth of Facebook</h2>
+
+<p>
+In 2002, Mark Zuckerberg enrolled at Harvard University, where he studied psychology and computer science.
+</p>
+
+<p>
+Harvard introduced him to a community of ambitious students, researchers and future professionals. It also provided an environment where he could experiment with new technological ideas.
+</p>
+
+<p>
+During his time at Harvard, Mark developed several online projects.
+</p>
+
+<p>
+One of his early projects was Facemash, a website that allowed students to compare photographs of other students. The project generated controversy because it used student photographs without proper permission.
+</p>
+
+<p>
+Although Facemash was short-lived, it demonstrated the popularity of online social interaction among university students.
+</p>
+
+<h3>The Idea Behind Facebook</h3>
+
+<p>
+Mark later worked with fellow students to develop a social networking website that would allow people to create profiles, connect with friends and share information.
+</p>
+
+<p>
+On February 4, 2004, Facebook was launched as TheFacebook.
+</p>
+
+<p>
+Initially, the platform was designed for Harvard students. Its purpose was to help students connect and communicate through an online community.
+</p>
+
+<p>
+Nobody could have predicted how large the platform would eventually become.
+</p>
+</section>
+
+<!-- CHAPTER 5 -->
+
+<section class="story">
+<h2>Chapter 5: Harvard and the Facebook Revolution</h2>
+
+<p>
+When Facebook was first introduced, it quickly attracted the attention of Harvard students.
+</p>
+
+<p>
+Students found it interesting because they could create profiles, connect with classmates and discover people within their university community.
+</p>
+
+<p>
+The platform became popular, and its popularity spread beyond Harvard.
+</p>
+
+<p>
+Other universities, including institutions in the United States, began gaining access to the service.
+</p>
+
+<h3>Growing Beyond One University</h3>
+
+<p>
+As more students joined, Facebook became a powerful communication platform.
+</p>
+
+<p>
+Its success demonstrated that people wanted simple and convenient ways to connect with friends and communities online.
+</p>
+
+<p>
+The website was gradually becoming more than a university project. It was developing into a business with international potential.
+</p>
+
+<p>
+This period marked the beginning of a major transformation in online communication.
+</p>
+</section>
+
+<!-- CHAPTER 6 -->
+
+<section class="story">
+<h2>Chapter 6: Leaving Harvard and Building a Company</h2>
+
+<p>
+As Facebook continued growing, Mark Zuckerberg faced an important decision about his future.
+</p>
+
+<p>
+He had the opportunity to continue his university education or dedicate more time to developing the rapidly growing company.
+</p>
+
+<p>
+In 2004, he moved to California with other members of the Facebook team to focus on the business.
+</p>
+
+<p>
+He eventually left Harvard without completing his degree at that time.
+</p>
+
+<p>
+Building Facebook was not an easy task. The company needed programmers, employees, investors and a clear business strategy.
+</p>
+
+<h3>Turning an Idea into a Business</h3>
+
+<p>
+Mark and his team worked to improve the platform, attract users and build the infrastructure required to support its growing community.
+</p>
+
+<p>
+Investors also began taking an interest in Facebook because of its rapid growth and potential.
+</p>
+
+<p>
+The company developed from a small student project into a major technology business.
+</p>
+
+<p>
+In 2017, Harvard awarded Mark Zuckerberg an honorary degree.
+</p>
+</section>
+
+<!-- CHAPTER 7 -->
+
+<section class="story">
+<h2>Chapter 7: Facebook's Global Expansion</h2>
+
+<p>
+Facebook continued expanding and eventually became available to people around the world.
+</p>
+
+<p>
+Millions of users began using the platform to communicate with friends, share photographs, publish updates and participate in online communities.
+</p>
+
+<p>
+The introduction of additional features helped make Facebook an important part of everyday digital life.
+</p>
+
+<h3>New Opportunities</h3>
+
+<p>
+Facebook also became an important platform for businesses, advertisers, journalists, content creators and organizations.
+</p>
+
+<p>
+Businesses could create pages, advertise products and communicate directly with customers.
+</p>
+
+<p>
+The platform changed the way many organizations approached marketing and communication.
+</p>
+
+<h3>Major Acquisitions</h3>
+
+<p>
+Under Mark Zuckerberg's leadership, Facebook acquired several important technology companies.
+</p>
+
+<ul>
+<li>Instagram was acquired in 2012.</li>
+<li>WhatsApp was acquired in 2014.</li>
+<li>Oculus VR was acquired in 2014.</li>
+</ul>
+
+<p>
+These acquisitions helped expand the company's presence in social media, messaging and virtual reality.
+</p>
+</section>
+
+<!-- CHAPTER 8 -->
+
+<section class="story">
+<h2>Chapter 8: Challenges and Controversies</h2>
+
+<p>
+Success did not mean that Mark Zuckerberg's journey was free from difficulties.
+</p>
+
+<p>
+As Facebook grew into one of the world's largest social media platforms, it faced serious questions about privacy, data protection, misinformation and the influence of social media on society.
+</p>
+
+<h3>Privacy Concerns</h3>
+
+<p>
+Facebook faced criticism over how users' personal information was collected, stored and shared.
+</p>
+
+<p>
+The Cambridge Analytica controversy in 2018 brought international attention to concerns about personal data and political advertising.
+</p>
+
+<p>
+Mark Zuckerberg appeared before lawmakers in the United States to answer questions about the company's practices.
+</p>
+
+<h3>Public Responsibility</h3>
+
+<p>
+The company also faced criticism concerning harmful content, misinformation and the safety of young users.
+</p>
+
+<p>
+These challenges demonstrated that running a global technology company involves responsibilities beyond developing software and making profits.
+</p>
+
+<p>
+They also raised important questions about the relationship between technology companies and society.
+</p>
+</section>
+
+<!-- CHAPTER 9 -->
+
+<section class="story">
+<h2>Chapter 9: Marriage, Family and Personal Life</h2>
+
+<p>
+Mark Zuckerberg's personal life is another important part of his biography.
+</p>
+
+<p>
+He met Priscilla Chan while studying at Harvard University. Their relationship developed during their university years.
+</p>
+
+<p>
+The couple married on May 19, 2012, in a private ceremony.
+</p>
+
+<p>
+Priscilla Chan is a physician and philanthropist. Together, they established the Chan Zuckerberg Initiative in 2015.
+</p>
+
+<h3>Family Life</h3>
+
+<p>
+Mark and Priscilla have three daughters.
+</p>
+
+<p>
+Despite the responsibilities of managing a major technology company, Zuckerberg has often spoken about the importance of family.
+</p>
+
+<h3>Philanthropy</h3>
+
+<p>
+Through the Chan Zuckerberg Initiative, the couple supports projects in areas such as science, education and community development.
+</p>
+
+<p>
+Their philanthropic activities reflect an interest in using resources and technology to address major social challenges.
+</p>
+</section>
+
+<!-- CHAPTER 10 -->
+
+<section class="story">
+<h2>Chapter 10: Meta and the Future of Technology</h2>
+
+<p>
+In October 2021, Facebook announced that its parent company would change its name to Meta Platforms.
+</p>
+
+<p>
+The change reflected a broader vision for the future of digital communication and technology.
+</p>
+
+<p>
+Meta continued operating Facebook, Instagram and WhatsApp while investing in new areas of technology.
+</p>
+
+<h3>The Metaverse</h3>
+
+<p>
+One of Zuckerberg's major ambitions was the development of the metaverse, a concept involving interconnected virtual environments where people could interact, work and experience digital activities.
+</p>
+
+<p>
+Meta invested heavily in virtual reality and augmented reality technologies to support this vision.
+</p>
+
+<h3>Artificial Intelligence</h3>
+
+<p>
+Artificial intelligence also became an important part of Meta's strategy.
+</p>
+
+<p>
+The company invested in AI research, computing infrastructure and products designed to make digital experiences more useful.
+</p>
+
+<p>
+This reflects Zuckerberg's continued interest in shaping the future of technology.
+</p>
+</section>
+
+<!-- CHAPTER 11 -->
+
+<section class="story">
+<h2>Chapter 11: Achievements and Legacy</h2>
+
+<p>
+Mark Zuckerberg is widely recognized as one of the most influential technology entrepreneurs of the modern era.
+</p>
+
+<p>
+His work helped transform the way people communicate, share information and build communities online.
+</p>
+
+<h3>Major Achievements</h3>
+
+<ul>
+<li>Co-founded Facebook in 2004.</li>
+<li>Helped build one of the world's largest social media companies.</li>
+<li>Led the expansion of Facebook into a global platform.</li>
+<li>Oversaw the acquisitions of Instagram and WhatsApp.</li>
+<li>Co-founded the Chan Zuckerberg Initiative.</li>
+<li>Led Meta's investments in artificial intelligence and virtual reality.</li>
+</ul>
+
+<h3>His Influence on the World</h3>
+
+<p>
+Facebook changed how individuals communicate with one another and how businesses reach their customers.
+</p>
+
+<p>
+It created new opportunities for content creators, entrepreneurs, advertisers and online communities.
+</p>
+
+<p>
+However, its influence also created important debates about privacy, technology regulation and the responsibilities of social media companies.
+</p>
+
+<p>
+His legacy will therefore be remembered through both the opportunities his innovations created and the challenges associated with their impact on society.
+</p>
+</section>
+
+<!-- CHAPTER 12 -->
+
+<section class="story">
+<h2>Chapter 12: Lessons from His Life</h2>
+
+<p>
+The story of Mark Zuckerberg offers several lessons for young people, students, programmers and aspiring entrepreneurs.
+</p>
+
+<h3>1. Start with What You Know</h3>
+
+<p>
+Zuckerberg began with computer programming projects. He used the skills he had developed to create something useful.
+</p>
+
+<h3>2. Be Curious</h3>
+
+<p>
+His early interest in technology encouraged him to experiment, learn and develop new ideas.
+</p>
+
+<h3>3. Solve Problems</h3>
+
+<p>
+Many successful technology products begin with an attempt to solve a problem or make something easier.
+</p>
+
+<h3>4. Keep Learning</h3>
+
+<p>
+Technology changes constantly. Anyone interested in building a successful career in technology must continue learning and improving.
+</p>
+
+<h3>5. Understand Responsibility</h3>
+
+<p>
+Building a successful business also means considering how its products affect customers, communities and society.
+</p>
+
+<h3>6. Turn Ideas into Action</h3>
+
+<p>
+An idea becomes meaningful when someone takes the time to develop, test and improve it.
+</p>
+
+<p>
+Mark Zuckerberg's journey demonstrates how programming, creativity, ambition and teamwork can contribute to building something that influences millions of people.
+</p>
+
+<h3>Conclusion</h3>
+
+<p>
+From a curious child interested in computers to the leader of a global technology company, Mark Zuckerberg's story is one of innovation, ambition, achievement and controversy.
+</p>
+
+<p>
+His life reminds us that technology can create enormous opportunities, but it also comes with great responsibilities.
+</p>
+
+<p>
+For young people who dream of becoming programmers, inventors or entrepreneurs, his journey provides an example of what can happen when knowledge and ideas are transformed into practical projects.
+</p>
+</section>
+
+
+<!-- CHAPTER NAVIGATION -->
+
+<div class="navigation" id="navigation" style="display:none;">
+
+<button onclick="previousChapter()">Previous</button>
+
+<button class="home-btn" onclick="goHome()">Curriculum</button>
+
+<button onclick="nextChapter()">Next</button>
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p><strong>WebBook - Biography Stories</strong></p>
+
+<p>
+Learn from the lives, journeys and achievements
+of great innovators.
+</p>
+
+<div class="footer-buttons">
+
+<a class="home-link"
+href="https://webdeveloper-cpu.github.io/Webbook-/">
+🏠 Homepage
+</a>
+
+<a
+href="https://www.facebook.com/profile.php?id=100094470710864"
+target="_blank"
+rel="noopener noreferrer">
+👍 Follow Us
+</a>
+
+</div>
+
+<p style="margin-top:20px;">
+&copy; 2026 WebBook. All rights reserved.
+</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const chapters = document.querySelectorAll(".story");
+
+let currentChapter = 0;
+
+function openChapter(index){
+
+    if(index < 0 || index >= chapters.length) return;
+
+    document.getElementById("homepage").style.display="none";
+
+    document.getElementById("curriculum").style.display="none";
+
+    chapters.forEach(chapter=>{
+        chapter.style.display="none";
+    });
+
+    currentChapter=index;
+
+    chapters[currentChapter].style.display="block";
+
+    document.getElementById("navigation").style.display="flex";
+
+    window.scrollTo(0,0);
+
+}
+
+function nextChapter(){
+
+    if(currentChapter < chapters.length-1){
+
+        openChapter(currentChapter+1);
+
+    }else{
+
+        alert("Congratulations! You have completed the biography.");
+
+        goHome();
+
+    }
+
+}
+
+function previousChapter(){
+
+    if(currentChapter > 0){
+
+        openChapter(currentChapter-1);
+
+    }else{
+
+        goHome();
+
+    }
+
+}
+
+function goHome(){
+
+    chapters.forEach(chapter=>{
+        chapter.style.display="none";
+    });
+
+    document.getElementById("homepage").style.display="block";
+
+    document.getElementById("curriculum").style.display="block";
+
+    document.getElementById("navigation").style.display="none";
+
+    window.scrollTo(0,0);
+
+}
+
+</script>
+
+  %;
+    max-width:350px;
+    height:230px;
+    object-fit:cover;
+    border-radius:10px;
+    margin:15px 0;
+}
+
+.curriculum{
+    background:white;
+    padding:20px;
+    margin-top:20px;
+    border-radius:12px;
+}
+
+.curriculum h2{
+    color:#102b50;
+    margin-bottom:15px;
+}
+
+.chapter-btn{
+    display:block;
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    background:#e9f1fb;
+    border:1px solid #cbdcf0;
+    border-radius:7px;
+    color:#102b50;
+    font-size:15px;
+    text-align:left;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.chapter-btn:hover{
+    background:#102b50;
+    color:white;
+}
+
+.story{
+    display:none;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 3px 12px #0001;
+}
+
+.story h2{
+    color:#102b50;
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.story h3{
+    color:#205b91;
+    margin:20px 0 8px;
+}
+
+.story p{
+    margin-bottom:15px;
+    text-align:justify;
+}
+
+.story ul{
+    margin:10px 0 20px 25px;
+}
+
+.navigation{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.navigation button{
+    flex:1;
+    min-width:100px;
+    padding:12px;
+    border:none;
+    border-radius:7px;
+    background:#102b50;
+    color:white;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.navigation button:hover{
+    background:#2466a5;
+}
+
+.home-btn{
+    background:#555 !important;
+}
+
+footer{
+    background:#102b50;
+    color:white;
+    text-align:center;
+    padding:25px 15px;
+    margin-top:30px;
+}
+
+.footer-buttons{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:18px;
+}
+
+.footer-buttons a{
+    display:inline-block;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:7px;
+    font-family:Arial,sans-serif;
+    font-weight:bold;
+    color:white;
+    background:#1877f2;
+}
+
+.footer-buttons a:hover{
+    opacity:.8;
+}
+
+.footer-buttons .home-link{
+    background:white;
+    color:#102b50;
+}
+
+@media(max-width:600px){
+    header h1{
+        font-size:22px;
+    }
+
+    .story{
+        padding:18px;
+    }
+
+    .story h2{
+        font-size:21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>THE STORY OF MARK ZUCKERBERG</h1>
+    <p>From a Young Computer Programmer to the Founder of Facebook</p>
+</header>
+
+<div class="container">
+
+<!-- HOMEPAGE -->
+
+<section class="cover" id="homepage">
+
+    <h2>Biography of Mark Zuckerberg</h2>
+
+    <img
+    src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Mark_Zuckerberg_F8_2019_Keynote_%2847604763262%29_%28cropped%29.jpg"
+    alt="Mark Zuckerberg">
+
+    <p>
+    This is the inspiring biography of Mark Zuckerberg,
+    the American technology entrepreneur who co-founded
+    Facebook and helped transform how people communicate
+    across the world.
+    </p>
+
+    <p>
+    Discover his childhood, education, early interest in
+    computers, the creation of Facebook, his challenges,
+    achievements and influence on modern technology.
+    </p>
+
+    <button class="navigation"
+    style="width:100%;border:none;background:#102b50;color:white;padding:14px;border-radius:7px;cursor:pointer;justify-content:center;"
+    onclick="openChapter(0)">
+    Start Reading
+    </button>
+
+</section>
+
+<!-- CURRICULUM -->
+
+<section class="curriculum" id="curriculum">
+
+<h2>Biography Curriculum</h2>
+
+<button class="chapter-btn" onclick="openChapter(0)">Chapter 1: Early Life and Childhood</button>
+
+<button class="chapter-btn" onclick="openChapter(1)">Chapter 2: Education and Interest in Computers</button>
+
+<button class="chapter-btn" onclick="openChapter(2)">Chapter 3: The Beginning of His Programming Journey</button>
+
+<button class="chapter-btn" onclick="openChapter(3)">Chapter 4: The Birth of Facebook</button>
+
+<button class="chapter-btn" onclick="openChapter(4)">Chapter 5: Harvard and the Facebook Revolution</button>
+
+<button class="chapter-btn" onclick="openChapter(5)">Chapter 6: Leaving Harvard and Building a Company</button>
+
+<button class="chapter-btn" onclick="openChapter(6)">Chapter 7: Facebook's Global Expansion</button>
+
+<button class="chapter-btn" onclick="openChapter(7)">Chapter 8: Challenges and Controversies</button>
+
+<button class="chapter-btn" onclick="openChapter(8)">Chapter 9: Marriage, Family and Personal Life</button>
+
+<button class="chapter-btn" onclick="openChapter(9)">Chapter 10: Meta and the Future of Technology</button>
+
+<button class="chapter-btn" onclick="openChapter(10)">Chapter 11: Achievements and Legacy</button>
+
+<button class="chapter-btn" onclick="openChapter(11)">Chapter 12: Lessons from His Life</button>
+
+</section>
+
+<!-- CHAPTER 1 -->
+
+<section class="story">
+<h2>Chapter 1: Early Life and Childhood</h2>
+
+<p>
+Mark Elliot Zuckerberg was born on May 14, 1984, in White Plains, New York, United States. He grew up in a family that valued education, learning and intellectual development.
+</p>
+
+<p>
+His father, Edward Zuckerberg, worked as a dentist, while his mother, Karen Zuckerberg, worked as a psychiatrist before focusing more on raising the family. Mark grew up with three sisters: Randi, Donna and Arielle.
+</p>
+
+<p>
+From an early age, Mark demonstrated curiosity about how things worked. He enjoyed learning, solving problems and exploring new ideas. Unlike many children who spent most of their time playing ordinary games, Mark developed a strong interest in technology and computers.
+</p>
+
+<p>
+His family supported his interests and encouraged him to learn. This support helped create an environment where his curiosity could grow.
+</p>
+
+<h3>A Childhood Full of Curiosity</h3>
+
+<p>
+Mark was particularly interested in mathematics, science and programming. His interest in computers was not simply about using technology. He wanted to understand how computer programs worked and how he could create his own.
+</p>
+
+<p>
+This curiosity eventually became the foundation of his journey into the world of technology.
+</p>
+</section>
+
+<!-- CHAPTER 2 -->
+
+<section class="story">
+<h2>Chapter 2: Education and Interest in Computers</h2>
+
+<p>
+Mark Zuckerberg attended Ardsley High School before transferring to Phillips Exeter Academy, a prestigious boarding school in New Hampshire.
+</p>
+
+<p>
+At school, he performed well academically and developed interests in mathematics, science, classical languages and computer programming.
+</p>
+
+<p>
+He was not only interested in studying textbooks. He also enjoyed practical projects that allowed him to apply what he learned.
+</p>
+
+<h3>Discovering the Power of Programming</h3>
+
+<p>
+As his computer knowledge increased, Mark began understanding that programming could be used to solve real-life problems.
+</p>
+
+<p>
+He experimented with software development and started creating programs that could perform useful tasks.
+</p>
+
+<p>
+His parents recognized his interest and arranged for him to receive additional computer programming lessons.
+</p>
+
+<p>
+His education helped him develop the technical and intellectual abilities that would later become important in building Facebook.
+</p>
+</section>
+
+<!-- CHAPTER 3 -->
+
+<section class="story">
+<h2>Chapter 3: The Beginning of His Programming Journey</h2>
+
+<p>
+Before Facebook became famous, Mark Zuckerberg had already demonstrated an impressive ability to develop computer programs.
+</p>
+
+<p>
+One of his early projects was a software application called ZuckNet. He created it to help his family communicate between different parts of their home and his father's dental office.
+</p>
+
+<p>
+ZuckNet allowed messages to be sent between computers, making communication easier.
+</p>
+
+<p>
+Another notable project was Synapse, a music recommendation program that learned about users' musical preferences.
+</p>
+
+<p>
+The program attracted attention from major technology companies, including Microsoft and AOL.
+</p>
+
+<h3>What These Projects Revealed</h3>
+
+<p>
+These early projects demonstrated that Mark was interested in creating technology that could connect people and make everyday activities easier.
+</p>
+
+<p>
+Although he was still young, he was already developing the mindset of a software entrepreneur.
+</p>
+
+<p>
+His early programming experiences prepared him for the much bigger project that would eventually change his life.
+</p>
+</section>
+
+<!-- CHAPTER 4 -->
+
+<section class="story">
+<h2>Chapter 4: The Birth of Facebook</h2>
+
+<p>
+In 2002, Mark Zuckerberg enrolled at Harvard University, where he studied psychology and computer science.
+</p>
+
+<p>
+Harvard introduced him to a community of ambitious students, researchers and future professionals. It also provided an environment where he could experiment with new technological ideas.
+</p>
+
+<p>
+During his time at Harvard, Mark developed several online projects.
+</p>
+
+<p>
+One of his early projects was Facemash, a website that allowed students to compare photographs of other students. The project generated controversy because it used student photographs without proper permission.
+</p>
+
+<p>
+Although Facemash was short-lived, it demonstrated the popularity of online social interaction among university students.
+</p>
+
+<h3>The Idea Behind Facebook</h3>
+
+<p>
+Mark later worked with fellow students to develop a social networking website that would allow people to create profiles, connect with friends and share information.
+</p>
+
+<p>
+On February 4, 2004, Facebook was launched as TheFacebook.
+</p>
+
+<p>
+Initially, the platform was designed for Harvard students. Its purpose was to help students connect and communicate through an online community.
+</p>
+
+<p>
+Nobody could have predicted how large the platform would eventually become.
+</p>
+</section>
+
+<!-- CHAPTER 5 -->
+
+<section class="story">
+<h2>Chapter 5: Harvard and the Facebook Revolution</h2>
+
+<p>
+When Facebook was first introduced, it quickly attracted the attention of Harvard students.
+</p>
+
+<p>
+Students found it interesting because they could create profiles, connect with classmates and discover people within their university community.
+</p>
+
+<p>
+The platform became popular, and its popularity spread beyond Harvard.
+</p>
+
+<p>
+Other universities, including institutions in the United States, began gaining access to the service.
+</p>
+
+<h3>Growing Beyond One University</h3>
+
+<p>
+As more students joined, Facebook became a powerful communication platform.
+</p>
+
+<p>
+Its success demonstrated that people wanted simple and convenient ways to connect with friends and communities online.
+</p>
+
+<p>
+The website was gradually becoming more than a university project. It was developing into a business with international potential.
+</p>
+
+<p>
+This period marked the beginning of a major transformation in online communication.
+</p>
+</section>
+
+<!-- CHAPTER 6 -->
+
+<section class="story">
+<h2>Chapter 6: Leaving Harvard and Building a Company</h2>
+
+<p>
+As Facebook continued growing, Mark Zuckerberg faced an important decision about his future.
+</p>
+
+<p>
+He had the opportunity to continue his university education or dedicate more time to developing the rapidly growing company.
+</p>
+
+<p>
+In 2004, he moved to California with other members of the Facebook team to focus on the business.
+</p>
+
+<p>
+He eventually left Harvard without completing his degree at that time.
+</p>
+
+<p>
+Building Facebook was not an easy task. The company needed programmers, employees, investors and a clear business strategy.
+</p>
+
+<h3>Turning an Idea into a Business</h3>
+
+<p>
+Mark and his team worked to improve the platform, attract users and build the infrastructure required to support its growing community.
+</p>
+
+<p>
+Investors also began taking an interest in Facebook because of its rapid growth and potential.
+</p>
+
+<p>
+The company developed from a small student project into a major technology business.
+</p>
+
+<p>
+In 2017, Harvard awarded Mark Zuckerberg an honorary degree.
+</p>
+</section>
+
+<!-- CHAPTER 7 -->
+
+<section class="story">
+<h2>Chapter 7: Facebook's Global Expansion</h2>
+
+<p>
+Facebook continued expanding and eventually became available to people around the world.
+</p>
+
+<p>
+Millions of users began using the platform to communicate with friends, share photographs, publish updates and participate in online communities.
+</p>
+
+<p>
+The introduction of additional features helped make Facebook an important part of everyday digital life.
+</p>
+
+<h3>New Opportunities</h3>
+
+<p>
+Facebook also became an important platform for businesses, advertisers, journalists, content creators and organizations.
+</p>
+
+<p>
+Businesses could create pages, advertise products and communicate directly with customers.
+</p>
+
+<p>
+The platform changed the way many organizations approached marketing and communication.
+</p>
+
+<h3>Major Acquisitions</h3>
+
+<p>
+Under Mark Zuckerberg's leadership, Facebook acquired several important technology companies.
+</p>
+
+<ul>
+<li>Instagram was acquired in 2012.</li>
+<li>WhatsApp was acquired in 2014.</li>
+<li>Oculus VR was acquired in 2014.</li>
+</ul>
+
+<p>
+These acquisitions helped expand the company's presence in social media, messaging and virtual reality.
+</p>
+</section>
+
+<!-- CHAPTER 8 -->
+
+<section class="story">
+<h2>Chapter 8: Challenges and Controversies</h2>
+
+<p>
+Success did not mean that Mark Zuckerberg's journey was free from difficulties.
+</p>
+
+<p>
+As Facebook grew into one of the world's largest social media platforms, it faced serious questions about privacy, data protection, misinformation and the influence of social media on society.
+</p>
+
+<h3>Privacy Concerns</h3>
+
+<p>
+Facebook faced criticism over how users' personal information was collected, stored and shared.
+</p>
+
+<p>
+The Cambridge Analytica controversy in 2018 brought international attention to concerns about personal data and political advertising.
+</p>
+
+<p>
+Mark Zuckerberg appeared before lawmakers in the United States to answer questions about the company's practices.
+</p>
+
+<h3>Public Responsibility</h3>
+
+<p>
+The company also faced criticism concerning harmful content, misinformation and the safety of young users.
+</p>
+
+<p>
+These challenges demonstrated that running a global technology company involves responsibilities beyond developing software and making profits.
+</p>
+
+<p>
+They also raised important questions about the relationship between technology companies and society.
+</p>
+</section>
+
+<!-- CHAPTER 9 -->
+
+<section class="story">
+<h2>Chapter 9: Marriage, Family and Personal Life</h2>
+
+<p>
+Mark Zuckerberg's personal life is another important part of his biography.
+</p>
+
+<p>
+He met Priscilla Chan while studying at Harvard University. Their relationship developed during their university years.
+</p>
+
+<p>
+The couple married on May 19, 2012, in a private ceremony.
+</p>
+
+<p>
+Priscilla Chan is a physician and philanthropist. Together, they established the Chan Zuckerberg Initiative in 2015.
+</p>
+
+<h3>Family Life</h3>
+
+<p>
+Mark and Priscilla have three daughters.
+</p>
+
+<p>
+Despite the responsibilities of managing a major technology company, Zuckerberg has often spoken about the importance of family.
+</p>
+
+<h3>Philanthropy</h3>
+
+<p>
+Through the Chan Zuckerberg Initiative, the couple supports projects in areas such as science, education and community development.
+</p>
+
+<p>
+Their philanthropic activities reflect an interest in using resources and technology to address major social challenges.
+</p>
+</section>
+
+<!-- CHAPTER 10 -->
+
+<section class="story">
+<h2>Chapter 10: Meta and the Future of Technology</h2>
+
+<p>
+In October 2021, Facebook announced that its parent company would change its name to Meta Platforms.
+</p>
+
+<p>
+The change reflected a broader vision for the future of digital communication and technology.
+</p>
+
+<p>
+Meta continued operating Facebook, Instagram and WhatsApp while investing in new areas of technology.
+</p>
+
+<h3>The Metaverse</h3>
+
+<p>
+One of Zuckerberg's major ambitions was the development of the metaverse, a concept involving interconnected virtual environments where people could interact, work and experience digital activities.
+</p>
+
+<p>
+Meta invested heavily in virtual reality and augmented reality technologies to support this vision.
+</p>
+
+<h3>Artificial Intelligence</h3>
+
+<p>
+Artificial intelligence also became an important part of Meta's strategy.
+</p>
+
+<p>
+The company invested in AI research, computing infrastructure and products designed to make digital experiences more useful.
+</p>
+
+<p>
+This reflects Zuckerberg's continued interest in shaping the future of technology.
+</p>
+</section>
+
+<!-- CHAPTER 11 -->
+
+<section class="story">
+<h2>Chapter 11: Achievements and Legacy</h2>
+
+<p>
+Mark Zuckerberg is widely recognized as one of the most influential technology entrepreneurs of the modern era.
+</p>
+
+<p>
+His work helped transform the way people communicate, share information and build communities online.
+</p>
+
+<h3>Major Achievements</h3>
+
+<ul>
+<li>Co-founded Facebook in 2004.</li>
+<li>Helped build one of the world's largest social media companies.</li>
+<li>Led the expansion of Facebook into a global platform.</li>
+<li>Oversaw the acquisitions of Instagram and WhatsApp.</li>
+<li>Co-founded the Chan Zuckerberg Initiative.</li>
+<li>Led Meta's investments in artificial intelligence and virtual reality.</li>
+</ul>
+
+<h3>His Influence on the World</h3>
+
+<p>
+Facebook changed how individuals communicate with one another and how businesses reach their customers.
+</p>
+
+<p>
+It created new opportunities for content creators, entrepreneurs, advertisers and online communities.
+</p>
+
+<p>
+However, its influence also created important debates about privacy, technology regulation and the responsibilities of social media companies.
+</p>
+
+<p>
+His legacy will therefore be remembered through both the opportunities his innovations created and the challenges associated with their impact on society.
+</p>
+</section>
+
+<!-- CHAPTER 12 -->
+
+<section class="story">
+<h2>Chapter 12: Lessons from His Life</h2>
+
+<p>
+The story of Mark Zuckerberg offers several lessons for young people, students, programmers and aspiring entrepreneurs.
+</p>
+
+<h3>1. Start with What You Know</h3>
+
+<p>
+Zuckerberg began with computer programming projects. He used the skills he had developed to create something useful.
+</p>
+
+<h3>2. Be Curious</h3>
+
+<p>
+His early interest in technology encouraged him to experiment, learn and develop new ideas.
+</p>
+
+<h3>3. Solve Problems</h3>
+
+<p>
+Many successful technology products begin with an attempt to solve a problem or make something easier.
+</p>
+
+<h3>4. Keep Learning</h3>
+
+<p>
+Technology changes constantly. Anyone interested in building a successful career in technology must continue learning and improving.
+</p>
+
+<h3>5. Understand Responsibility</h3>
+
+<p>
+Building a successful business also means considering how its products affect customers, communities and society.
+</p>
+
+<h3>6. Turn Ideas into Action</h3>
+
+<p>
+An idea becomes meaningful when someone takes the time to develop, test and improve it.
+</p>
+
+<p>
+Mark Zuckerberg's journey demonstrates how programming, creativity, ambition and teamwork can contribute to building something that influences millions of people.
+</p>
+
+<h3>Conclusion</h3>
+
+<p>
+From a curious child interested in computers to the leader of a global technology company, Mark Zuckerberg's story is one of innovation, ambition, achievement and controversy.
+</p>
+
+<p>
+His life reminds us that technology can create enormous opportunities, but it also comes with great responsibilities.
+</p>
+
+<p>
+For young people who dream of becoming programmers, inventors or entrepreneurs, his journey provides an example of what can happen when knowledge and ideas are transformed into practical projects.
+</p>
+</section>
+
+
+<!-- CHAPTER NAVIGATION -->
+
+<div class="navigation" id="navigation" style="display:none;">
+
+<button onclick="previousChapter()">Previous</button>
+
+<button class="home-btn" onclick="goHome()">Curriculum</button>
+
+<button onclick="nextChapter()">Next</button>
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p><strong>WebBook - Biography Stories</strong></p>
+
+<p>
+Learn from the lives, journeys and achievements
+of great innovators.
+</p>
+
+<div class="footer-buttons">
+
+<a class="home-link"
+href="https://webdeveloper-cpu.github.io/Webbook-/">
+🏠 Homepage
+</a>
+
+<a
+href="https://www.facebook.com/profile.php?id=100094470710864"
+target="_blank"
+rel="noopener noreferrer">
+👍 Follow Us
+</a>
+
+</div>
+
+<p style="margin-top:20px;">
+&copy; 2026 WebBook. All rights reserved.
+</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const chapters = document.querySelectorAll(".story");
+
+let currentChapter = 0;
+
+function openChapter(index){
+
+    if(index < 0 || index >= chapters.length) return;
+
+    document.getElementById("homepage").style.display="none";
+
+    document.getElementById("curriculum").style.display="none";
+
+    chapters.forEach(chapter=>{
+        chapter.style.display="none";
+    });
+
+    currentChapter=index;
+
+    chapters[currentChapter].style.display="block";
+
+    document.getElementById("navigation").style.display="flex";
+
+    window.scrollTo(0,0);
+
+}
+
+function nextChapter(){
+
+    if(currentChapter < chapters.length-1){
+
+        openChapter(currentChapter+1);
+
+    }else{
+
+        alert("Congratulations! You have completed the biography.");
+
+        goHome();
+
+    }
+
+}
+
+function previousChapter(){
+
+    if(currentChapter > 0){
+
+        openChapter(currentChapter-1);
+
+    }else{
+
+        goHome();
+
+    }
+
+}
+
+function goHome(){
+
+    chapters.forEach(chapter=>{
+        chapter.style.display="none";
+    });
+
+    document.getElementById("homepage").style.display="block";
+
+    document.getElementById("curriculum").style.display="block";
+
+    document.getElementById("navigation").style.display="none";
+
+    window.scrollTo(0,0);
+
+}
+
+</script>
+
+<script src="https://5gvci.com/act/files/tag.min.js?z=11559859"
+data-cfasync="false" async></script>
+
+<script>
+(function(s){
+    s.dataset.zone='11560080';
+    s.src='https://nap5k.com/tag.min.js';
+})([document.documentElement, document.body]
+.filter(Boolean).pop().appendChild(document.createElement('script')));
+</script>
+  
+</body>
+</html>
+
+</body>
+</html>

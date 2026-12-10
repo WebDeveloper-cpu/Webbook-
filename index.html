@@ -1,121 +1,521 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="WebBook is an online library where you can discover and read books online.">
-<title>WebBook - Your Online Reading Library</title>
+<meta name="theme-color" content="#102b50">
+<meta name="description" content="WebBook is an online library for books, education, technology and the latest Nigerian news.">
+<title>WebBook - Online Library and Latest News</title>
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f7f8fc;color:#202b3c}
+
+body{
+ font-family:Arial,sans-serif;
+ background:#f7f8fc;
+ color:#202b3c;
+ line-height:1.6;
+}
 
 header{
- background:#102b50;color:white;padding:18px 7%;
- display:flex;justify-content:space-between;align-items:center;
- flex-wrap:wrap;gap:15px
+ background:#102b50;
+ color:white;
+ padding:17px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
 }
+
 .logo{font-size:27px;font-weight:bold}
 .logo span{color:#f5b544}
-nav{display:flex;gap:22px;flex-wrap:wrap}
+
+nav{display:flex;gap:18px;flex-wrap:wrap}
 nav a{color:white;text-decoration:none;font-size:14px}
+
+.header-actions{display:flex;gap:8px;flex-wrap:wrap}
+
+.header-btn{
+ padding:10px 13px;
+ background:#f5b544;
+ color:#102b50;
+ border:0;
+ border-radius:5px;
+ font-weight:bold;
+ cursor:pointer;
+}
 
 .hero{
  background:linear-gradient(120deg,#102b50,#17649a);
- color:white;padding:75px 7%;text-align:center
+ color:white;
+ padding:65px 7%;
+ text-align:center;
 }
-.hero h1{font-size:40px;margin-bottom:15px}
-.hero p{font-size:17px;margin-bottom:28px;color:#e3edf8}
+
+.hero h1{font-size:40px;margin-bottom:12px}
+.hero p{margin-bottom:25px;color:#e3edf8}
 
 .search{
- max-width:600px;margin:auto;display:flex;background:white;
- border-radius:8px;overflow:hidden;padding:5px
-}
-.search input{
- flex:1;padding:14px;border:0;outline:none;
- font-size:15px;min-width:0
-}
-.search button{
- background:#f5b544;border:0;padding:0 22px;
- font-weight:bold;cursor:pointer;border-radius:5px
+ max-width:600px;
+ margin:auto;
+ display:flex;
+ background:white;
+ border-radius:8px;
+ padding:5px;
+ overflow:hidden;
 }
 
-.container{padding:40px 7%;max-width:1450px;margin:auto}
+.search input{
+ flex:1;
+ min-width:0;
+ padding:14px;
+ border:0;
+ outline:none;
+ font-size:15px;
+}
+
+.search button{
+ background:#f5b544;
+ border:0;
+ padding:0 20px;
+ font-weight:bold;
+ cursor:pointer;
+ border-radius:5px;
+}
+
+.container{
+ padding:40px 7%;
+ max-width:1450px;
+ margin:auto;
+}
+
 .section-title{font-size:25px;margin-bottom:22px}
 
 .categories{
- display:flex;gap:12px;flex-wrap:wrap;margin-bottom:35px
+ display:flex;
+ gap:12px;
+ flex-wrap:wrap;
+ margin-bottom:35px;
 }
+
 .categories button{
- padding:10px 19px;border:1px solid #dce2ec;
- border-radius:25px;background:white;cursor:pointer
+ padding:10px 18px;
+ border:1px solid #dce2ec;
+ border-radius:25px;
+ background:white;
+ cursor:pointer;
 }
-.categories button.active,.categories button:hover{
- background:#102b50;color:white
+
+.categories button.active,
+.categories button:hover{
+ background:#102b50;
+ color:white;
 }
 
 .books{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
- gap:23px
+ gap:23px;
 }
+
 .book{
- background:white;border-radius:10px;overflow:hidden;
- box-shadow:0 3px 14px #0000000c;transition:.2s
+ background:white;
+ border-radius:10px;
+ overflow:hidden;
+ box-shadow:0 3px 14px #0000000c;
+ transition:.2s;
 }
+
 .book:hover{transform:translateY(-5px)}
 
 .cover{
- height:220px;display:flex;align-items:center;
- justify-content:center;text-align:center;padding:20px;
- color:white;font-size:21px;font-weight:bold;
- background:linear-gradient(140deg,#183c65,#3576a4)
+ height:220px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:20px;
+ color:white;
+ font-size:21px;
+ font-weight:bold;
+ background:linear-gradient(140deg,#183c65,#3576a4);
 }
+
 .book:nth-child(3n+2) .cover{
- background:linear-gradient(140deg,#743c58,#c77b8c)
+ background:linear-gradient(140deg,#743c58,#c77b8c);
 }
+
 .book:nth-child(3n) .cover{
- background:linear-gradient(140deg,#426044,#91a66c)
+ background:linear-gradient(140deg,#426044,#91a66c);
 }
 
 .book-info{padding:15px}
 .book-info h3{font-size:16px;margin-bottom:8px}
-.book-info p{font-size:13px;color:#77808e;margin-bottom:12px}
+.book-info p{font-size:13px;color:#77808e;margin-bottom:8px}
 
 .read-btn{
- display:block;width:100%;padding:11px;
- background:#102b50;color:white;border:0;
- border-radius:5px;cursor:pointer;text-align:center;
- text-decoration:none;font-size:14px
+ display:block;
+ width:100%;
+ padding:11px;
+ background:#102b50;
+ color:white;
+ border-radius:5px;
+ text-align:center;
+ text-decoration:none;
+ font-size:14px;
+ margin-top:10px;
 }
+
 .read-btn:hover{background:#17649a}
 
 .empty{
- padding:30px;text-align:center;
- grid-column:1/-1;color:#777
+ padding:30px;
+ text-align:center;
+ grid-column:1/-1;
+ color:#777;
 }
+
+/* NEWS */
+
+.news-section{margin-top:55px}
+
+.news-intro{color:#697386;margin-bottom:20px}
+
+.news-toolbar{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:12px;
+ flex-wrap:wrap;
+ margin-bottom:20px;
+}
+
+.news-toolbar button{
+ padding:11px 18px;
+ border:0;
+ border-radius:5px;
+ background:#102b50;
+ color:white;
+ cursor:pointer;
+}
+
+.news-toolbar button:disabled{opacity:.6}
+
+.news-search{
+ padding:12px;
+ border:1px solid #dce2ec;
+ border-radius:6px;
+ min-width:180px;
+ flex:1;
+ max-width:350px;
+}
+
+.news-categories{
+ display:flex;
+ gap:10px;
+ flex-wrap:wrap;
+ margin:20px 0;
+}
+
+.news-categories button{
+ padding:10px 17px;
+ border:1px solid #dce2ec;
+ background:white;
+ color:#102b50;
+ border-radius:25px;
+ cursor:pointer;
+ font-size:13px;
+}
+
+.news-categories button.active,
+.news-categories button:hover{
+ background:#102b50;
+ color:white;
+}
+
+.news-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+ gap:18px;
+}
+
+.news-card{
+ background:white;
+ border-radius:9px;
+ padding:18px;
+ box-shadow:0 3px 12px #0000000b;
+ border:1px solid #edf0f5;
+ display:flex;
+ flex-direction:column;
+}
+
+.news-source{
+ font-size:12px;
+ color:#17649a;
+ font-weight:bold;
+ margin-bottom:8px;
+}
+
+.news-category{
+ display:inline-block;
+ background:#eaf1fa;
+ color:#17649a;
+ padding:5px 10px;
+ border-radius:15px;
+ font-size:11px;
+ font-weight:bold;
+ margin-bottom:10px;
+ align-self:flex-start;
+}
+
+.news-card h3{
+ font-size:17px;
+ line-height:1.45;
+ margin-bottom:10px;
+}
+
+.news-card p{
+ font-size:14px;
+ color:#697386;
+ margin-bottom:13px;
+}
+
+.news-date{
+ font-size:12px;
+ color:#999;
+ margin-top:auto;
+ margin-bottom:10px;
+}
+
+.news-link{
+ display:inline-block;
+ background:#102b50;
+ color:white;
+ text-decoration:none;
+ padding:9px 13px;
+ border-radius:5px;
+ text-align:center;
+}
+
+.news-link:hover{background:#17649a}
+
+.news-status{
+ padding:20px;
+ background:white;
+ border-radius:8px;
+ color:#697386;
+ margin-bottom:20px;
+ text-align:center;
+}
+
+/* SMARTLINK ADVERTISEMENTS */
+
+.smartlink-section{
+ margin:25px 0;
+ padding:20px;
+ background:white;
+ border:1px solid #e5eaf1;
+ border-radius:10px;
+}
+
+.smartlink-heading{
+ font-size:19px;
+ margin-bottom:5px;
+ color:#102b50;
+}
+
+.smartlink-intro{
+ color:#77808e;
+ font-size:13px;
+ margin-bottom:15px;
+}
+
+.smartlink-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+ gap:12px;
+}
+
+.smartlink-card{
+ display:block;
+ padding:19px 12px;
+ border-radius:8px;
+ background:linear-gradient(135deg,#102b50,#17649a);
+ color:white;
+ text-decoration:none;
+ text-align:center;
+ transition:.2s;
+ box-shadow:0 3px 10px #00000012;
+}
+
+.smartlink-card:hover{
+ transform:translateY(-4px);
+ background:#17649a;
+}
+
+.smartlink-card strong{
+ display:block;
+ font-size:15px;
+ margin-bottom:8px;
+}
+
+.smartlink-card span{
+ font-size:12px;
+ color:#f5b544;
+}
+
+.smartlink-label{
+ display:block;
+ font-size:10px;
+ color:#f5b544;
+ margin-bottom:8px;
+ letter-spacing:1px;
+}
+
+/* AFFILIATE ADVERTISEMENTS */
+
+.ad-banner{
+ grid-column:1/-1;
+ margin:15px 0;
+ padding:23px;
+ border-radius:10px;
+ background:linear-gradient(120deg,#102b50,#17649a);
+ color:white;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+ flex-wrap:wrap;
+ box-shadow:0 4px 15px #00000012;
+}
+
+.ad-banner h3{font-size:20px;margin-bottom:5px}
+.ad-banner p{font-size:14px;color:#e3edf8}
+
+.ad-banner a{
+ background:#f5b544;
+ color:#102b50;
+ text-decoration:none;
+ padding:11px 18px;
+ border-radius:5px;
+ font-weight:bold;
+ white-space:nowrap;
+}
+
+.ad-label{
+ font-size:10px;
+ letter-spacing:1px;
+ color:#f5b544;
+ display:block;
+ margin-bottom:5px;
+}
+
+/* ABOUT AND INSTALL */
 
 .about{
- background:white;padding:35px;border-radius:10px;
- line-height:1.8;margin-top:45px
+ background:white;
+ padding:30px;
+ border-radius:10px;
+ line-height:1.8;
+ margin-top:50px;
 }
+
 .about h2{margin-bottom:15px}
 
-footer{
- background:#102b50;color:white;text-align:center;
- padding:35px 15px;margin-top:45px;line-height:2
+.install-box{
+ margin-top:35px;
+ padding:25px;
+ background:#eaf1fa;
+ border-radius:10px;
 }
+
+.install-box h2{margin-bottom:10px}
+
+.primary-btn{
+ background:#102b50;
+ color:white;
+ padding:12px 18px;
+ border:0;
+ border-radius:5px;
+ cursor:pointer;
+ font-weight:bold;
+ margin-top:12px;
+}
+
+/* INSTALL MODAL */
+
+.modal{
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#0009;
+ z-index:9999;
+ padding:20px;
+ overflow-y:auto;
+}
+
+.modal-content{
+ background:white;
+ max-width:520px;
+ margin:35px auto;
+ padding:25px;
+ border-radius:10px;
+ position:relative;
+}
+
+.modal-content h2{margin-bottom:15px}
+.modal-content h3{font-size:16px;margin-top:17px;margin-bottom:5px}
+.modal-content p{font-size:14px;margin-bottom:8px}
+
+.close-modal{
+ position:absolute;
+ right:15px;
+ top:10px;
+ font-size:25px;
+ border:0;
+ background:none;
+ cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+ background:#102b50;
+ color:white;
+ text-align:center;
+ padding:35px 15px;
+ margin-top:45px;
+ line-height:2;
+}
+
 footer a{color:#f5b544;text-decoration:none}
 
-@media(max-width:600px){
+@media(max-width:700px){
+
  header{justify-content:center;text-align:center}
  nav{justify-content:center}
- .hero{padding:55px 5%}
+ .header-actions{justify-content:center}
+ .hero{padding:50px 5%}
  .hero h1{font-size:30px}
  .container{padding:30px 5%}
- .books{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+
+ .books{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+ }
+
  .cover{height:170px;font-size:17px}
  .book-info{padding:10px}
+ .news-grid{grid-template-columns:1fr}
+
+ .ad-banner{
+  flex-direction:column;
+  align-items:flex-start;
+ }
+
+ .search button{padding:0 12px}
 }
 </style>
 </head>
@@ -123,177 +523,418 @@ footer a{color:#f5b544;text-decoration:none}
 <body>
 
 <header>
+
  <div class="logo">Web<span>Book</span></div>
+
  <nav>
   <a href="#">Home</a>
   <a href="#books">Books</a>
   <a href="#categories">Categories</a>
+  <a href="#news">Latest News</a>
   <a href="#about">About Us</a>
   <a href="#contact">Contact</a>
  </nav>
+
+ <div class="header-actions">
+  <button class="header-btn" onclick="openBrowser()">
+   Open in Browser
+  </button>
+
+  <button class="header-btn" onclick="showInstall()">
+   Install WebBook
+  </button>
+ </div>
+
 </header>
 
 <section class="hero">
+
  <h1>Discover a World of Books</h1>
- <p>Read, learn and explore books from anywhere.</p>
+
+ <p>Read, learn and explore books and the latest news from anywhere.</p>
 
  <div class="search">
   <input id="searchInput" type="search"
    placeholder="Search for a book or author...">
+
   <button onclick="searchBooks()">Search</button>
  </div>
+
 </section>
 
 <main class="container">
 
+<!-- BOOK CATEGORIES -->
+
 <section id="categories">
+
  <h2 class="section-title">Explore Categories</h2>
 
  <div class="categories">
+
   <button class="active" onclick="filterBooks('All',this)">All Books</button>
   <button onclick="filterBooks('Education',this)">Education</button>
   <button onclick="filterBooks('Technology',this)">Technology</button>
   <button onclick="filterBooks('Fiction',this)">Fiction</button>
+     <button onclick="filterBooks('Non-Fiction',this)">Non-Fiction</button>
   <button onclick="filterBooks('History',this)">History</button>
   <button onclick="filterBooks('Religion',this)">Religion</button>
   <button onclick="filterBooks('Business',this)">Business</button>
+
  </div>
+
 </section>
+
+<!-- BOOKS -->
 
 <section id="books">
+
  <h2 class="section-title">Popular Books</h2>
+
  <div class="books" id="bookList"></div>
+
 </section>
 
+<!-- NEWS -->
+
+<section class="news-section" id="news">
+
+ <h2 class="section-title">Latest Nigerian News</h2>
+
+ <p class="news-intro">
+ Stay informed with the latest headlines from Nigerian newspapers
+ and television news publishers.
+ </p>
+
+ <div class="news-toolbar">
+
+  <input
+   class="news-search"
+   id="newsSearch"
+   type="search"
+   placeholder="Search news headlines..."
+   oninput="filterNews()">
+
+  <button id="refreshButton" onclick="loadNews()">
+   ↻ Refresh News
+  </button>
+
+ </div>
+
+ <!-- NEWS CATEGORIES -->
+
+ <div class="news-categories">
+
+  <button class="active" onclick="filterNewsCategory('All',this)">
+   All News
+  </button>
+
+  <button onclick="filterNewsCategory('Politics',this)">
+   Politics
+  </button>
+
+  <button onclick="filterNewsCategory('Technology',this)">
+   Technology
+  </button>
+
+  <button onclick="filterNewsCategory('Business',this)">
+   Business
+  </button>
+
+  <button onclick="filterNewsCategory('Education',this)">
+   Education
+  </button>
+
+  <button onclick="filterNewsCategory('Entertainment',this)">
+   Entertainment
+  </button>
+
+  <button onclick="filterNewsCategory('Sports',this)">
+   Sports
+  </button>
+
+  <button onclick="filterNewsCategory('World News',this)">
+   World News
+  </button>
+
+  <button onclick="filterNewsCategory('Health',this)">
+   Health
+  </button>
+
+  <button onclick="filterNewsCategory('General News',this)">
+   General News
+  </button>
+
+ </div>
+
+ <!-- SMARTLINKS -->
+
+ <section class="smartlink-section">
+
+  <h3 class="smartlink-heading">
+   Recommended Sponsored Links
+  </h3>
+
+  <p class="smartlink-intro">
+   Explore these sponsored offers from our advertising partners.
+  </p>
+
+  <div class="smartlink-grid" id="smartlinkList"></div>
+
+ </section>
+
+ <div id="newsStatus" class="news-status">
+  Loading the latest news...
+ </div>
+
+ <div id="newsList" class="news-grid"></div>
+
+ <p style="font-size:12px;color:#888;margin-top:20px">
+ News headlines and summaries are supplied by their respective
+ publishers' RSS feeds. Select Read Full Story to visit the original
+ publisher. WebBook does not claim ownership of their articles.
+ </p>
+
+</section>
+
+<!-- ABOUT -->
+
 <section class="about" id="about">
+
  <h2>About WebBook</h2>
+
  <p>
  Welcome to WebBook, your online reading library. Our mission is
  to make reading and learning accessible to everyone.
  Whether you are a student, teacher, professional or book lover,
  WebBook provides a place to discover books and enjoy reading.
  </p>
+
  <p>
  Explore different subjects, discover new ideas and develop
  your knowledge through reading.
  </p>
+
+ <p>
+ WebBook also provides access to Nigerian news headlines so
+ visitors can stay informed while enjoying their reading experience.
+ </p>
+
+</section>
+
+<!-- INSTALLATION -->
+
+<section class="install-box">
+
+ <h2>Install WebBook on Your Phone</h2>
+
+ <p>
+ Add WebBook to your phone's home screen and access your favourite
+ books and news more conveniently.
+ </p>
+
+ <button class="primary-btn" onclick="showInstall()">
+  How to Install WebBook
+ </button>
+
 </section>
 
 </main>
 
+<!-- INSTALLATION MODAL -->
+
+<div class="modal" id="installModal">
+
+ <div class="modal-content">
+
+  <button class="close-modal" onclick="closeInstall()">×</button>
+
+  <h2>Install WebBook</h2>
+
+  <p>Follow the instructions for your device.</p>
+
+  <h3>Android - Google Chrome</h3>
+
+  <p>1. Open WebBook using Google Chrome.</p>
+  <p>2. Tap the three dots at the top-right corner.</p>
+  <p>3. Select "Add to Home screen" or "Install app".</p>
+  <p>4. Confirm by tapping Add or Install.</p>
+
+  <h3>Android - Other Browsers</h3>
+
+  <p>1. Open WebBook in your browser.</p>
+  <p>2. Open the browser menu.</p>
+  <p>3. Look for "Add to Home Screen" or a similar option.</p>
+  <p>4. Confirm the installation.</p>
+
+  <h3>iPhone - Safari</h3>
+
+  <p>1. Open WebBook using Safari.</p>
+  <p>2. Tap the Share button.</p>
+  <p>3. Select "Add to Home Screen".</p>
+  <p>4. Tap Add.</p>
+
+  <p style="margin-top:15px;color:#777">
+   Note: Installation options depend on the browser and device.
+   WebBook must be hosted on an HTTPS website.
+  </p>
+
+  <button class="primary-btn" onclick="closeInstall()">
+   Close Instructions
+  </button>
+
+ </div>
+
+</div>
+
 <footer id="contact">
+
  <h2>WebBook</h2>
+
  <p>Your Online Reading Library</p>
  <p>Discover. Read. Learn.</p>
- <p><a href="https://www.facebook.com/profile.php?id=100094470710864">Follow Us On Facebook</a> </p>
- <p>&copy; <span id="year"></span> WebBook. All Rights Reserved.</p>
+
+ <p>
+  <a href="https://www.facebook.com/profile.php?id=100094470710864"
+  target="_blank" rel="noopener">
+  Follow Us On Facebook
+  </a>
+ </p>
+
+ <p>
+  <a href="#" onclick="showInstall();return false">
+   Install WebBook
+  </a>
+ </p>
+
+ <p>
+ &copy; <span id="year"></span> WebBook. All Rights Reserved.
+ </p>
+
 </footer>
 
 <script>
 
+// ===================================
+// BOOK DATABASE
+// ===================================
+
 const books = [
+
  {
   title:"How to Host a Website with HOSTAFRICA",
   author:"WebBook Editorial",
   category:"Technology",
   link:"hostafrica-tutorial.html"
  },
+
  {
-  title:"How To Monetize Your website With Monetag",
+  title:"How To Monetize Your Website With Monetag",
   author:"WebBook Editorial",
   category:"Technology",
-  link:"monetag-tutorial.html"
+  link:"Monetag-monetization.html"
  },
+
  {
   title:"The Art of Reading",
   author:"WebBook Editorial",
   category:"Fiction",
-  link:"books/the-art-of-reading.html"
+  link:"the-art-of-reading.html"
  },
+
  {
   title:"World History",
   author:"WebBook Editorial",
   category:"History",
-  link:"books/world-history.html"
+  link:"world-history.html"
  },
+
  {
-  title:"The Power of Faith",
+  title:"Six Spiritual Weapons of God",
   author:"WebBook Editorial",
   category:"Religion",
-  link:"books/the-power-of-faith.html"
+  link:"six-spiritual-weapons-of-god.html"
  },
+
  {
   title:"Learn How to Use Cleva to Receive Foreign Currency",
   author:"WebBook Editorial",
   category:"Business",
-  link:"cleva-tutorial.html"
+  link:"cleva.html"
  },
+
  {
-  title:"Introduction to JavaScript",
+  title:"Biography of Mark Zuckerberg",
   author:"WebBook Editorial",
-  category:"Technology",
-  link:"books/introduction-to-javascript.html"
+  category:"Non-Fiction",
+  link:"mark-zuckerberg.html"
  },
+
  {
   title:"Study Skills",
   author:"WebBook Editorial",
   category:"Education",
-  link:"books/study-skills.html"
+  link:"study-skills.html"
  }
+
 ];
 
-let currentCategory = "All";
+let currentCategory="All";
 
 function displayBooks(data){
 
- const list = document.getElementById("bookList");
- list.innerHTML = "";
+ const list=document.getElementById("bookList");
 
- if(data.length === 0){
-  list.innerHTML =
+ list.innerHTML="";
+
+ if(data.length===0){
+  list.innerHTML=
    '<div class="empty">No books found. Try another search.</div>';
   return;
  }
 
- data.forEach(book => {
+ data.forEach(book=>{
 
-  const card = document.createElement("article");
-  card.className = "book";
+  const card=document.createElement("article");
+  card.className="book";
 
-  const cover = document.createElement("div");
-  cover.className = "cover";
-  cover.textContent = book.title;
+  const cover=document.createElement("div");
+  cover.className="cover";
+  cover.textContent=book.title;
 
-  const info = document.createElement("div");
-  info.className = "book-info";
+  const info=document.createElement("div");
+  info.className="book-info";
 
-  const title = document.createElement("h3");
-  title.textContent = book.title;
+  const title=document.createElement("h3");
+  title.textContent=book.title;
 
-  const author = document.createElement("p");
-  author.textContent = book.author;
+  const author=document.createElement("p");
+  author.textContent=book.author;
 
-  const category = document.createElement("p");
-  category.textContent = book.category;
+  const category=document.createElement("p");
+  category.textContent=book.category;
 
-  const button = document.createElement("a");
-  button.className = "read-btn";
-  button.href = book.link;
-  button.textContent = "Read Online";
+  const button=document.createElement("a");
+  button.className="read-btn";
+  button.href=book.link;
+  button.target="_blank";
+  button.rel="noopener";
+  button.textContent="Read Online";
 
-  info.append(title, author, category, button);
-  card.append(cover, info);
+  info.append(title,author,category,button);
+  card.append(cover,info);
   list.appendChild(card);
 
  });
+
 }
 
 function filterBooks(category,button){
 
- currentCategory = category;
+ currentCategory=category;
 
  document.querySelectorAll(".categories button")
- .forEach(b => b.classList.remove("active"));
+ .forEach(b=>b.classList.remove("active"));
 
  button.classList.add("active");
 
@@ -302,36 +943,678 @@ function filterBooks(category,button){
 
 function searchBooks(){
 
- const query = document.getElementById("searchInput")
+ const query=document.getElementById("searchInput")
  .value.toLowerCase();
 
- const results = books.filter(book => {
+ const results=books.filter(book=>{
 
-  const matchesCategory =
-   currentCategory === "All" ||
-   book.category === currentCategory;
+  const matchesCategory=
+   currentCategory==="All"||
+   book.category===currentCategory;
 
-  const matchesSearch =
-   book.title.toLowerCase().includes(query) ||
-   book.author.toLowerCase().includes(query) ||
+  const matchesSearch=
+   book.title.toLowerCase().includes(query)||
+   book.author.toLowerCase().includes(query)||
    book.category.toLowerCase().includes(query);
 
-  return matchesCategory && matchesSearch;
+  return matchesCategory&&matchesSearch;
 
  });
 
  displayBooks(results);
 }
 
+
+// ===================================
+// OPEN IN BROWSER
+// ===================================
+
+function openBrowser(){
+
+ const newWindow=window.open(
+  window.location.href,
+  "_blank"
+ );
+
+ if(!newWindow){
+  alert(
+   "Your browser blocked the new tab. Open the browser menu and select Open in browser or Open in new tab."
+  );
+ }
+
+}
+
+
+// ===================================
+// INSTALL INSTRUCTIONS
+// ===================================
+
+function showInstall(){
+
+ document.getElementById("installModal")
+ .style.display="block";
+
+}
+
+function closeInstall(){
+
+ document.getElementById("installModal")
+ .style.display="none";
+
+}
+
+window.addEventListener("click",function(event){
+
+ const modal=document.getElementById("installModal");
+
+ if(event.target===modal){
+  closeInstall();
+ }
+
+});
+
+
+// ===================================
+// SMARTLINK ADVERTISEMENTS
+// ===================================
+
+const smartLinks=[
+
+ {
+  title:"Sponsored Offer 1",
+  url:"https://uplcm.com/4/9317445"
+ },
+
+ {
+  title:"Sponsored Offer 2",
+  url:"https://uplcm.com/4/9300114"
+ },
+
+ {
+  title:"Sponsored Offer 3",
+  url:"https://uplcm.com/4/9797627"
+ },
+
+ {
+  title:"Sponsored Offer 4",
+  url:"https://uplcm.com/4/9319730"
+ },
+
+ {
+  title:"Sponsored Offer 5",
+  url:"https://uplcm.com/4/9797691"
+ }
+
+];
+
+function displaySmartLinks(){
+
+ const container=document.getElementById("smartlinkList");
+
+ container.innerHTML="";
+
+ smartLinks.forEach((ad,index)=>{
+
+  const link=document.createElement("a");
+
+  link.className="smartlink-card";
+  link.href=ad.url;
+  link.target="_blank";
+  link.rel="sponsored noopener noreferrer";
+
+  const label=document.createElement("span");
+  label.className="smartlink-label";
+  label.textContent="SPONSORED";
+
+  const title=document.createElement("strong");
+  title.textContent=ad.title;
+
+  const action=document.createElement("span");
+  action.textContent="Click to Explore";
+
+  link.append(label,title,action);
+  container.appendChild(link);
+
+ });
+
+}
+
+
+// ===================================
+// AFFILIATE ADVERTISEMENTS
+// ===================================
+
+const affiliateAds=[
+
+ {
+  title:"Start Your Own Website Today",
+  description:
+  "Get reliable web hosting with HOSTAFRICA and bring your website idea to life.",
+  button:"Get Web Hosting",
+  url:"https://www.hostafrica.ng/hosting/web-hosting/?aff=3440"
+ },
+
+ {
+  title:"Professional Email for Your Business",
+  description:
+  "Create professional business email addresses using HOSTAFRICA email hosting.",
+  button:"Get Email Hosting",
+  url:"https://www.hostafrica.ng/email-hosting/?aff=3440"
+ },
+
+ {
+  title:"Monetize Your Website with Monetag",
+  description:
+  "Discover website monetization opportunities and advertising solutions with Monetag.",
+  button:"Join Monetag",
+  url:"https://monetag.com/?ref_id=zUg8"
+ }
+
+];
+
+function createAdvertisement(index){
+
+ const ad=affiliateAds[index%affiliateAds.length];
+
+ const banner=document.createElement("div");
+ banner.className="ad-banner";
+
+ const content=document.createElement("div");
+
+ const label=document.createElement("span");
+ label.className="ad-label";
+ label.textContent="SPONSORED";
+
+ const heading=document.createElement("h3");
+ heading.textContent=ad.title;
+
+ const description=document.createElement("p");
+ description.textContent=ad.description;
+
+ content.append(label,heading,description);
+
+ const link=document.createElement("a");
+ link.href=ad.url;
+ link.target="_blank";
+ link.rel="sponsored noopener";
+ link.textContent=ad.button;
+
+ banner.append(content,link);
+
+ return banner;
+
+}
+
+
+// ===================================
+// NEWS RSS SOURCES
+// ===================================
+
+const newsFeeds=[
+
+ {
+  name:"Channels Television",
+  url:"https://www.channelstv.com/feed/"
+ },
+
+ {
+  name:"Arise News",
+  url:"https://www.arise.tv/feed/"
+ },
+
+ {
+  name:"Vanguard News",
+  url:"https://www.vanguardngr.com/feed/"
+ },
+
+ {
+  name:"The Punch",
+  url:"https://rss.punchng.com/v1/category/latest_news"
+ },
+
+ {
+  name:"The Whistler",
+  url:"https://news.google.com/rss/search?q=site%3Athewhistler.ng&hl=en-NG&gl=NG&ceid=NG%3Aen"
+ },
+
+ {
+  name:"The Guardian Nigeria",
+  url:"https://guardian.ng/feed/"
+ },
+
+ {
+  name:"Daily Post Nigeria",
+  url:"https://dailypost.ng/feed/"
+ },
+
+ {
+  name:"Politics Nigeria",
+  url:"https://news.google.com/rss/search?q=site%3Apoliticsnigeria.com&hl=en-NG&gl=NG&ceid=NG%3Aen"
+ },
+
+ {
+  name:"Nigerian Tribune",
+  url:"https://tribuneonlineng.com/feed/"
+ },
+
+ {
+  name:"Daily Trust",
+  url:"https://dailytrust.com/feed/"
+ },
+
+ {
+  name:"Premium Times",
+  url:"https://www.premiumtimesng.com/feed/"
+ },
+
+ {
+  name:"TheCable",
+  url:"https://www.thecable.ng/feed/"
+ }
+
+];
+
+let allNews=[];
+let currentNewsCategory="All";
+
+
+// ===================================
+// AUTOMATIC NEWS CATEGORIZATION
+// ===================================
+
+function getNewsCategory(title,description){
+
+ const text=(title+" "+description).toLowerCase();
+
+ const categories={
+
+  Politics:[
+   "election","president","governor","senate",
+   "politics","political","apc","pdp","labour party",
+   "minister","government","house of representatives",
+   "court","campaign","national assembly","politician"
+  ],
+
+  Technology:[
+   "technology","tech","artificial intelligence",
+   " ai ","software","computer","internet","cyber",
+   "smartphone","google","microsoft","apple","facebook",
+   "digital","robot","startup","app","mobile"
+  ],
+
+  Business:[
+   "business","economy","economic","bank",
+   "investment","market","naira","dollar",
+   "finance","company","companies","trade",
+   "entrepreneur","oil price","stock","revenue"
+  ],
+
+  Education:[
+   "education","school","university","student",
+   "students","teacher","teachers","jamb",
+   "waec","neco","admission","scholarship",
+   "examination","exam","academic"
+  ],
+
+  Entertainment:[
+   "entertainment","music","movie","film",
+   "celebrity","actor","actress","nollywood",
+   "singer","artist","comedy","album",
+   "wedding","fashion","award"
+  ],
+
+  Sports:[
+   "football","soccer","super eagles","premier league",
+   "arsenal","chelsea","manchester","liverpool",
+   "sport","sports","champions league","afcon",
+   "fifa","basketball","tennis","match"
+  ],
+
+  "World News":[
+   "united states","america","ukraine","russia",
+   "china","united kingdom","donald trump",
+   "international","foreign","global","united nations",
+   "israel","iran","world"
+  ],
+
+  Health:[
+   "health","hospital","doctor","medical",
+   "disease","medicine","patient","patients",
+   "cancer","virus","vaccine","outbreak",
+   "healthcare","nutrition"
+  ]
+
+ };
+
+ for(const category in categories){
+
+  if(categories[category].some(word=>
+   text.includes(word)
+  )){
+   return category;
+  }
+
+ }
+
+ return "General News";
+
+}
+
+
+// ===================================
+// FETCH RSS NEWS
+// ===================================
+
+async function fetchFeed(feed){
+
+ const api=
+ "https://api.rss2json.com/v1/api.json?rss_url="+
+ encodeURIComponent(feed.url);
+
+ const response=await fetch(api);
+
+ if(!response.ok){
+  throw new Error("Could not fetch "+feed.name);
+ }
+
+ const data=await response.json();
+
+ if(data.status!=="ok"){
+  throw new Error("Invalid RSS feed");
+ }
+
+ return (data.items||[]).map(item=>({
+
+  title:item.title||"Untitled news story",
+
+  description:item.description||item.content||"",
+
+  link:item.link,
+
+  date:item.pubDate,
+
+  source:feed.name,
+
+  category:getNewsCategory(
+   item.title||"",
+   item.description||item.content||""
+  )
+
+ })).filter(item=>item.link);
+
+}
+
+
+// ===================================
+// CLEAN NEWS TEXT
+// ===================================
+
+function cleanText(html){
+
+ const temp=document.createElement("div");
+
+ temp.innerHTML=html;
+
+ return (temp.textContent||temp.innerText||"")
+ .replace(/\s+/g," ")
+ .trim();
+
+}
+
+
+// ===================================
+// DISPLAY NEWS
+// ===================================
+
+function displayNews(items){
+
+ const list=document.getElementById("newsList");
+
+ list.innerHTML="";
+
+ if(items.length===0){
+
+  list.innerHTML=
+   '<div class="news-status">No matching headlines found in this category.</div>';
+
+  return;
+ }
+
+ items.forEach((news,index)=>{
+
+  const card=document.createElement("article");
+  card.className="news-card";
+
+  const source=document.createElement("div");
+  source.className="news-source";
+  source.textContent=news.source;
+
+  const category=document.createElement("span");
+  category.className="news-category";
+  category.textContent=news.category||"General News";
+
+  const title=document.createElement("h3");
+  title.textContent=news.title;
+
+  const description=document.createElement("p");
+
+  description.textContent=
+   cleanText(news.description).substring(0,180)||
+   "Read the original report for more information.";
+
+  const date=document.createElement("div");
+  date.className="news-date";
+
+  const parsedDate=new Date(news.date);
+
+  date.textContent=
+   !isNaN(parsedDate.getTime())
+   ?parsedDate.toLocaleString()
+   :"Latest update";
+
+  const link=document.createElement("a");
+  link.className="news-link";
+  link.href=news.link;
+  link.target="_blank";
+  link.rel="noopener";
+  link.textContent="Read Full Story";
+
+  card.append(
+   source,
+   category,
+   title,
+   description,
+   date,
+   link
+  );
+
+  list.appendChild(card);
+
+  // Affiliate banners after every five news stories.
+
+  if((index+1)%5===0){
+
+   list.appendChild(
+    createAdvertisement(
+     Math.floor((index+1)/5)-1
+    )
+   );
+
+  }
+
+ });
+
+}
+
+
+// ===================================
+// FILTER NEWS BY CATEGORY
+// ===================================
+
+function filterNewsCategory(category,button){
+
+ currentNewsCategory=category;
+
+ document.querySelectorAll(".news-categories button")
+ .forEach(btn=>btn.classList.remove("active"));
+
+ button.classList.add("active");
+
+ filterNews();
+
+}
+
+
+// ===================================
+// SEARCH NEWS
+// ===================================
+
+function filterNews(){
+
+ const query=document.getElementById("newsSearch")
+ .value.toLowerCase();
+
+ const results=allNews.filter(item=>{
+
+  const matchesSearch=
+   item.title.toLowerCase().includes(query)||
+   item.source.toLowerCase().includes(query)||
+   cleanText(item.description).toLowerCase().includes(query);
+
+  const matchesCategory=
+   currentNewsCategory==="All"||
+   item.category===currentNewsCategory;
+
+  return matchesSearch&&matchesCategory;
+
+ });
+
+ displayNews(results);
+
+}
+
+
+// ===================================
+// LOAD ALL NEWS
+// ===================================
+
+async function loadNews(){
+
+ const status=document.getElementById("newsStatus");
+ const button=document.getElementById("refreshButton");
+
+ button.disabled=true;
+ button.textContent="Loading...";
+
+ status.style.display="block";
+ status.textContent="Fetching the latest headlines...";
+
+ try{
+
+  const results=await Promise.allSettled(
+   newsFeeds.map(feed=>fetchFeed(feed))
+  );
+
+  allNews=[];
+
+  let successfulFeeds=0;
+
+  results.forEach(result=>{
+
+   if(result.status==="fulfilled"){
+
+    successfulFeeds++;
+    allNews.push(...result.value);
+
+   }
+
+  });
+
+  // Remove duplicate articles.
+
+  const seen=new Set();
+
+  allNews=allNews.filter(item=>{
+
+   const key=item.link||item.title;
+
+   if(seen.has(key))return false;
+
+   seen.add(key);
+
+   return true;
+
+  });
+
+  // Sort newest first.
+
+  allNews.sort((a,b)=>{
+
+   return new Date(b.date)-new Date(a.date);
+
+  });
+
+  // Maximum 60 headlines.
+
+  allNews=allNews.slice(0,60);
+
+  if(allNews.length===0){
+
+   status.textContent=
+    "News could not be loaded. Please check your internet connection or try again later.";
+
+   return;
+
+  }
+
+  status.textContent=
+   allNews.length+" headlines loaded from "+
+   successfulFeeds+" of "+newsFeeds.length+
+   " news sources.";
+
+  filterNews();
+
+ }catch(error){
+
+  status.textContent=
+   "Unable to load news. Please try again later.";
+
+  console.error(error);
+
+ }finally{
+
+  button.disabled=false;
+  button.textContent="↻ Refresh News";
+
+ }
+
+}
+
+
+// ===================================
+// INITIALIZE WEBSITE
+// ===================================
+
 document.getElementById("searchInput")
 .addEventListener("input",searchBooks);
 
-document.getElementById("year").textContent =
+document.getElementById("year").textContent=
  new Date().getFullYear();
 
 displayBooks(books);
 
+displaySmartLinks();
+
+loadNews();
+
+// Refresh headlines every 15 minutes.
+
+setInterval(loadNews,15*60*1000);
+
 </script>
+
+  <script src="https://5gvci.com/act/files/tag.min.js?z=11559859" data-cfasync="false" async></script>
 
 </body>
 </html>
+    
